@@ -61,7 +61,7 @@ Used the **Adversarial Robustness Toolbox** to generate adversarial samples, eva
 ## Milestones
 
 - 🏆 Completed the **2025 iThome Ironman** challenge with a cybersecurity series.
-- 🥈 Earned **EC-Council CEH Master** and ranked **#2 worldwide in March 2026** on the [EC-Council Global Ethical Hacking Leaderboard](https://www.eccouncil.org/ethical-hacking-leaderboard-/).
+- 🥈 Earned **EC-Council CEH Master** and ranked **#2 worldwide in March 2026** on the [EC-Council Global Ethical Hacking Leaderboard – March 2026](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png).
 - 💻 Ranked in the **top 2.3%** of Taiwan's CPE programming examination.
 - 🎓 Participated in **AIS3 EOF**, AIS3 Club, and NCPC; served as a university cybersecurity club leader and instructor.
 - 📄 Contributed to a research paper presented at **TANET & NCS 2023**.
