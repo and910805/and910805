@@ -58,6 +58,9 @@ Features and fixes merged into open-source security projects:
 | [**Regal** (Open Policy Agent)](https://github.com/open-policy-agent/regal) | Build the published container images with the same build tags as the release binaries | [#2264](https://github.com/open-policy-agent/regal/pull/2264) |
 | [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Crawl web pages in the encoding they declare when the server does not send one | [#219](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/219) |
 | [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Read the local scan range on Windows from the exact address and its subnet mask | [#222](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/222) |
+| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Replay a cookie finding with the check it reports, not one suggested by the cookie's name | [#227](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/227) |
+| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Keep a host's ports and CVEs on the dashboard after a later web-only scan, which checks neither | [#228](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/228) |
+| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Continue with the remaining targets when the port scan of one target fails, and still send the report | [#229](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/229) |
 
 [All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aand910805+-user%3Aand910805&type=pullrequests) · [In review](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aand910805+-user%3Aand910805&type=pullrequests)
 
