@@ -56,6 +56,8 @@ Features and fixes merged into open-source security projects:
 | [**Sigma to Hayabusa Converter**](https://github.com/Yamato-Security/sigma-to-hayabusa-converter) | Rename the field inside `fieldref` values, so converted Sigma rules can match Security 4688 events | [#62](https://github.com/Yamato-Security/sigma-to-hayabusa-converter/pull/62) |
 | [**OpenCTI Connectors**](https://github.com/OpenCTI-Platform/connectors) | Keep MWDB URL C2 entries that were dropped when observables were enabled | [#9199](https://github.com/OpenCTI-Platform/connectors/pull/9199) |
 | [**Regal** (Open Policy Agent)](https://github.com/open-policy-agent/regal) | Build the published container images with the same build tags as the release binaries | [#2264](https://github.com/open-policy-agent/regal/pull/2264) |
+| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Crawl web pages in the encoding they declare when the server does not send one | [#219](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/219) |
+| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Read the local scan range on Windows from the exact address and its subnet mask | [#222](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/222) |
 
 [All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aand910805+-user%3Aand910805&type=pullrequests) · [In review](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aand910805+-user%3Aand910805&type=pullrequests)
 
