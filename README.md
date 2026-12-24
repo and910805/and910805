@@ -44,6 +44,20 @@ I'm a cybersecurity engineer with hands-on experience in vulnerability research 
 - **Attack-Informed Defense** — Apply MITRE ATT&CK, vulnerability scanning, and controlled attack simulations to strengthen defensive controls.
 - **Security Automation** — Build Python tools and dashboards that turn raw security data into actionable insights.
 
+## Open Source Contributions
+
+Fixes merged into open-source security projects:
+
+| Project | What I fixed | Pull request |
+|---|---|---|
+| [**Hayabusa EVTX**](https://github.com/Yamato-Security/hayabusa-evtx) | Keep reading a Windows event log chunk after a damaged record, so the records behind it are no longer lost | [#106](https://github.com/Yamato-Security/hayabusa-evtx/pull/106) |
+| [**Suzaku**](https://github.com/Yamato-Security/suzaku) | Return a non-zero exit code on rejected options and refuse empty time ranges | [#210](https://github.com/Yamato-Security/suzaku/pull/210) |
+| [**Sigma to Hayabusa Converter**](https://github.com/Yamato-Security/sigma-to-hayabusa-converter) | Rename the field inside `fieldref` values, so converted Sigma rules can match Security 4688 events | [#62](https://github.com/Yamato-Security/sigma-to-hayabusa-converter/pull/62) |
+| [**OpenCTI Connectors**](https://github.com/OpenCTI-Platform/connectors) | Keep MWDB URL C2 entries that were dropped when observables were enabled | [#9199](https://github.com/OpenCTI-Platform/connectors/pull/9199) |
+| [**Regal** (Open Policy Agent)](https://github.com/open-policy-agent/regal) | Build the published container images with the same build tags as the release binaries | [#2264](https://github.com/open-policy-agent/regal/pull/2264) |
+
+[All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aand910805+-user%3Aand910805&type=pullrequests) · [In review](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aand910805+-user%3Aand910805&type=pullrequests)
+
 ## Featured Work
 
 ### Nessus Vulnerability Dashboard
