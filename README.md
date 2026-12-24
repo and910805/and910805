@@ -61,6 +61,12 @@ Features and fixes merged into open-source security projects:
 
 [All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aand910805+-user%3Aand910805&type=pullrequests) · [In review](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aand910805+-user%3Aand910805&type=pullrequests)
 
+### Security Advisories
+
+| Advisory | What I reported | Severity |
+|---|---|---|
+| [**GHSA-6wrr-3gr2-9f79**](https://github.com/GamehunterKaan/AutoPWN-Suite/security/advisories/GHSA-6wrr-3gr2-9f79)<br>AutoPWN Suite | A scanned web server could end the whole scan with one `Content-Type` header. Fixed in 2.12.0. | Medium |
+
 ## Featured Work
 
 ### Nessus Vulnerability Dashboard
