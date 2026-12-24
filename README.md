@@ -46,10 +46,11 @@ I'm a cybersecurity engineer with hands-on experience in vulnerability research 
 
 ## Open Source Contributions
 
-Fixes merged into open-source security projects:
+Features and fixes merged into open-source security projects:
 
-| Project | What I fixed | Pull request |
+| Project | What I changed | Pull request |
 |---|---|---|
+| [**Hayabusa**](https://github.com/Yamato-Security/hayabusa) | Add `--timestamp-check` to flag Windows events whose record header time and event time do not match | [#2014](https://github.com/Yamato-Security/hayabusa/pull/2014) |
 | [**Hayabusa EVTX**](https://github.com/Yamato-Security/hayabusa-evtx) | Keep reading a Windows event log chunk after a damaged record, so the records behind it are no longer lost | [#106](https://github.com/Yamato-Security/hayabusa-evtx/pull/106) |
 | [**Suzaku**](https://github.com/Yamato-Security/suzaku) | Return a non-zero exit code on rejected options and refuse empty time ranges | [#210](https://github.com/Yamato-Security/suzaku/pull/210) |
 | [**Sigma to Hayabusa Converter**](https://github.com/Yamato-Security/sigma-to-hayabusa-converter) | Rename the field inside `fieldref` values, so converted Sigma rules can match Security 4688 events | [#62](https://github.com/Yamato-Security/sigma-to-hayabusa-converter/pull/62) |
