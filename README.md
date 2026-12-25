@@ -1,177 +1,138 @@
-![Eric Zhuang — Cybersecurity Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D9F5,100:7B2FF7&height=190&section=header&text=ERIC%20ZHUANG&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=34&desc=CYBERSECURITY%20%7C%20AUTOMATION%20%7C%20BUILDING&descAlignY=55&descSize=16)
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00E5C3&center=true&vCenter=true&width=760&lines=Cybersecurity+Engineer;Vulnerability+Research+%26+CVE+Coordination;Detection+%26+Response;Security+Automation+with+Python)](https://git.io/typing-svg)
-
-![Hacker Intro](./about_me_.gif)
-
-研究弱點、守住系統，也用程式把資安工作做得更快、更準。<br>
-I investigate vulnerabilities, strengthen defenses, and automate security workflows.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://eric-s-dev-site.kuanlin.pro/)
-[![Email](https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:goole910805@gmail.com)
-[![iThome](https://img.shields.io/badge/2025%20鐵人賽-完賽文章-F5A623?style=for-the-badge)](https://ithelp.ithome.com.tw/users/20171891/ironman/8352)
-[![Profile Views](https://komarev.com/ghpvc/?username=and910805&label=PROFILE%20VIEWS&color=7B2FF7&style=for-the-badge)](https://github.com/and910805)
-
-</div>
-
----
-
-## About Me
-
-```console
-eric@security-lab:~$ whoami
-莊冠霖 / Eric Zhuang — Cybersecurity Engineer
-
-eric@security-lab:~$ cat focus.txt
-Vulnerability Research | CVE Coordination | Detection & Response | ISMS
-
-eric@security-lab:~$ ./build.sh
-Security Automation | Dashboards | Attack Simulation | AI Security
-```
+<img src="./banner.svg" width="100%" alt="Eric Zhuang (莊冠霖), Cybersecurity Engineer">
 
 我是一名資安工程師，具備弱點研究與 CVE 協調、ISO 27001／ISMS、端點偵測與回應，以及企業資安維運經驗。我習慣同時站在攻擊者與防禦者的角度思考，並用 Python 將繁瑣流程變成可重複、可追蹤的自動化工具。
 
-I'm a cybersecurity engineer with hands-on experience in vulnerability research and CVE coordination, ISO 27001/ISMS, endpoint detection and response, and enterprise security operations. I combine an attacker's perspective with a defender's discipline—and use Python to turn repetitive work into reliable, traceable automation.
+I'm a cybersecurity engineer with hands-on experience in vulnerability research and CVE coordination, ISO 27001/ISMS, endpoint detection and response, and enterprise security operations. I combine an attacker's perspective with a defender's discipline, and use Python to turn repetitive work into reliable, traceable automation.
 
-
-## What I Do
-
-- **Vulnerability Research** — Analyze and validate vulnerabilities, coordinate remediation, and support responsible CVE disclosure.
-- **Security Operations** — Monitor and manage Firewall, EDR, AV, Exchange, and security events; improve detection and response workflows.
-- **Security Governance** — Support ISO 27001 and ISMS operations, including risk assessments, audits, policies, and remediation tracking.
-- **Attack-Informed Defense** — Apply MITRE ATT&CK, vulnerability scanning, and controlled attack simulations to strengthen defensive controls.
-- **Security Automation** — Build Python tools and dashboards that turn raw security data into actionable insights.
+<a href="https://kuanlin.online/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F8F78?style=for-the-badge"></a> <a href="mailto:goole910805@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-33524D?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352"><img alt="2025 iThome 鐵人賽完賽文章" src="https://img.shields.io/badge/2025%20iThome%20%E9%90%B5%E4%BA%BA%E8%B3%BD-33524D?style=for-the-badge"></a>
 
 ## Open Source Contributions
 
-Features and fixes merged into open-source security projects:
+<a href="https://github.com/search?type=pullrequests&q=type%3Apr%20is%3Amerged%20author%3Aand910805%20-user%3Aand910805"><img alt="merged pull requests" src="https://img.shields.io/github/issues-search?query=type%3Apr%20is%3Amerged%20author%3Aand910805%20-user%3Aand910805&label=merged%20pull%20requests&style=for-the-badge&labelColor=10211F&color=0F8F78"></a>
 
-| Project | What I changed | Pull request |
-|---|---|---|
-| [**Hayabusa**](https://github.com/Yamato-Security/hayabusa) | Add `--timestamp-check` to flag Windows events whose record header time and event time do not match | [#2014](https://github.com/Yamato-Security/hayabusa/pull/2014) |
-| [**Hayabusa EVTX**](https://github.com/Yamato-Security/hayabusa-evtx) | Keep reading a Windows event log chunk after a damaged record, so the records behind it are no longer lost | [#106](https://github.com/Yamato-Security/hayabusa-evtx/pull/106) |
-| [**Suzaku**](https://github.com/Yamato-Security/suzaku) | Return a non-zero exit code on rejected options and refuse empty time ranges | [#210](https://github.com/Yamato-Security/suzaku/pull/210) |
-| [**Sigma to Hayabusa Converter**](https://github.com/Yamato-Security/sigma-to-hayabusa-converter) | Rename the field inside `fieldref` values, so converted Sigma rules can match Security 4688 events | [#62](https://github.com/Yamato-Security/sigma-to-hayabusa-converter/pull/62) |
-| [**OpenCTI Connectors**](https://github.com/OpenCTI-Platform/connectors) | Keep MWDB URL C2 entries that were dropped when observables were enabled | [#9199](https://github.com/OpenCTI-Platform/connectors/pull/9199) |
-| [**Regal** (Open Policy Agent)](https://github.com/open-policy-agent/regal) | Build the published container images with the same build tags as the release binaries | [#2264](https://github.com/open-policy-agent/regal/pull/2264) |
-| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Crawl web pages in the encoding they declare when the server does not send one | [#219](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/219) |
-| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Read the local scan range on Windows from the exact address and its subnet mask | [#222](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/222) |
-| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Replay a cookie finding with the check it reports, not one suggested by the cookie's name | [#227](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/227) |
-| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Keep a host's ports and CVEs on the dashboard after a later web-only scan, which checks neither | [#228](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/228) |
-| [**AutoPWN Suite**](https://github.com/GamehunterKaan/AutoPWN-Suite) | Continue with the remaining targets when the port scan of one target fails, and still send the report | [#229](https://github.com/GamehunterKaan/AutoPWN-Suite/pull/229) |
+Fixes and features merged into projects maintained by other people. More are [in review](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Aopen+author%3Aand910805+-user%3Aand910805).
 
-[All merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aand910805+-user%3Aand910805&type=pullrequests) · [In review](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Aand910805+-user%3Aand910805&type=pullrequests)
+#### Digital forensics and threat hunting
 
-### Security Advisories
+<table>
+<tr>
+<td width="270"><img src="https://github.com/Yamato-Security.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/Yamato-Security"><b>Yamato Security</b></a><br><sub>Hayabusa, Suzaku and their tools for event log and cloud log analysis</sub></td>
+<td width="576"><ul><li><a href="https://github.com/Yamato-Security/hayabusa"><b>Hayabusa</b></a> added <code>--timestamp-check</code>, which flags events whose record header time and event time do not match <a href="https://github.com/Yamato-Security/hayabusa/pull/2014">#2014</a></li><li><a href="https://github.com/Yamato-Security/hayabusa-evtx"><b>Hayabusa EVTX</b></a> keeps reading a log chunk after a damaged record, so the records behind it are no longer lost <a href="https://github.com/Yamato-Security/hayabusa-evtx/pull/106">#106</a></li><li><a href="https://github.com/Yamato-Security/suzaku"><b>Suzaku</b></a> returns a non-zero exit code on rejected options, refuses empty time ranges, and has tests for GeoIP enrichment <a href="https://github.com/Yamato-Security/suzaku/pull/210">#210</a>, <a href="https://github.com/Yamato-Security/suzaku/pull/211">#211</a></li><li><a href="https://github.com/Yamato-Security/sigma-to-hayabusa-converter"><b>Sigma converter</b></a> renames the field inside <code>fieldref</code> values, so converted rules can match Security 4688 events <a href="https://github.com/Yamato-Security/sigma-to-hayabusa-converter/pull/62">#62</a></li></ul></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/abrignoni.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/abrignoni/iLEAPP"><b>iLEAPP</b></a> and <a href="https://github.com/abrignoni/ALEAPP"><b>ALEAPP</b></a><br><sub>iOS and Android forensics</sub></td>
+<td width="576">Both now reject a negative length in the protobuf decoder, which could make it read the same fields forever <a href="https://github.com/abrignoni/iLEAPP/pull/3538">iLEAPP&nbsp;#3538</a>, <a href="https://github.com/abrignoni/ALEAPP/pull/2686">ALEAPP&nbsp;#2686</a></td>
+</tr>
+</table>
 
-| Advisory | What I reported | Severity |
-|---|---|---|
-| [**GHSA-6wrr-3gr2-9f79**](https://github.com/GamehunterKaan/AutoPWN-Suite/security/advisories/GHSA-6wrr-3gr2-9f79)<br>AutoPWN Suite | A scanned web server could end the whole scan with one `Content-Type` header. Fixed in 2.12.0. | Medium |
+#### Security scanning, intelligence and policy
 
-## Featured Work
+<table>
+<tr>
+<td width="270"><img src="https://raw.githubusercontent.com/GamehunterKaan/AutoPWN-Suite/HEAD/images/logo.png" width="36" height="36" alt=""><br><a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><b>AutoPWN Suite</b></a><br><sub>Automated vulnerability scanner</sub></td>
+<td width="576"><ul><li>Crawls pages in the encoding they declare <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/219">#219</a></li><li>Reads the local scan range on Windows from the exact address <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/222">#222</a></li><li>Replays a cookie finding with the check it reports <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/227">#227</a></li><li>Keeps a host's ports and CVEs after a later web-only scan <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/228">#228</a></li><li>Continues with the remaining targets when one port scan fails <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/229">#229</a></li></ul></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/OpenCTI-Platform.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/OpenCTI-Platform/connectors"><b>OpenCTI Connectors</b></a><br><sub>Threat intelligence platform</sub></td>
+<td width="576">Keeps MWDB URL C2 entries that were dropped when observables were enabled <a href="https://github.com/OpenCTI-Platform/connectors/pull/9199">#9199</a></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/open-policy-agent.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/open-policy-agent/regal"><b>Regal</b></a><br><sub>Linter for Open Policy Agent's Rego</sub></td>
+<td width="576">Builds the container images with the same build tags as the release binaries <a href="https://github.com/open-policy-agent/regal/pull/2264">#2264</a></td>
+</tr>
+</table>
 
-### Nessus Vulnerability Dashboard
+#### Data, science and developer tools
 
-Built an interactive **Python + Streamlit** dashboard that transforms Nessus scan results into clear views by CVSS severity and time range, making remediation progress easier to track and communicate.
+<table>
+<tr>
+<td width="270"><img src="https://github.com/bruin-data.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/bruin-data/ingestr"><b>ingestr</b></a><br><sub>Copies data between databases</sub></td>
+<td width="576">Keeps the decimals when arrays are loaded into PostgreSQL <code>numeric[]</code> columns <a href="https://github.com/bruin-data/ingestr/pull/1597">#1597</a></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/merenlab.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/merenlab/anvio"><b>anvi'o</b></a><br><sub>Analysis platform for 'omics data</sub></td>
+<td width="576">Brought back the lost switch for help tooltips in the interactive interface <a href="https://github.com/merenlab/anvio/pull/2955">#2955</a></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/kahlan.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/kahlan/kahlan"><b>Kahlan</b></a><br><sub>PHP test framework</sub></td>
+<td width="576">Fixed code patching of files with Windows line endings <a href="https://github.com/kahlan/kahlan/pull/458">#458</a></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/chflame163.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><b>ComfyUI LayerStyle Advance</b></a><br><sub>Image editing nodes for ComfyUI</sub></td>
+<td width="576">Made BiRefNet Ultra V2 work with half precision models <a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance/pull/155">#155</a></td>
+</tr>
+</table>
 
-### MITRE ATT&CK — APT29 Simulation
+### Security advisory
 
-Designed a controlled attack path based on **APT29 techniques**, covering credential access, lateral movement, and persistence to support detection-rule validation and incident-response exercises.
+<table>
+<tr>
+<td width="270"><a href="https://github.com/GamehunterKaan/AutoPWN-Suite/security/advisories/GHSA-6wrr-3gr2-9f79"><b>GHSA-6wrr-3gr2-9f79</b></a><br><sub>AutoPWN Suite, severity: medium</sub></td>
+<td width="576">I reported that a scanned web server could end the whole scan with one <code>Content-Type</code> header. Fixed in 2.12.0.</td>
+</tr>
+</table>
 
-### Adversarial AI Security Research
+## My Projects
 
-Used the **Adversarial Robustness Toolbox** to generate adversarial samples, evaluate model resilience across attack vectors, and explore practical mitigation strategies.
+<table>
+<tr>
+<td width="423" valign="top"><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><b>Nessus Vulnerability Dashboard</b></a><br>A <b>Python and Streamlit</b> dashboard that turns Nessus scan results into clear views by CVSS severity and time range, making remediation progress easier to track and communicate.</td>
+<td width="423" valign="top"><a href="https://github.com/and910805/mini-edr"><b>mini-edr</b></a><br>Runtime threat detection for Linux containers with <b>eBPF and Go</b>, mapped to MITRE ATT&amp;CK.</td>
+</tr>
+<tr>
+<td width="423" valign="top"><a href="https://github.com/and910805/eventlens"><b>EventLens</b></a><br>A local Windows event log investigation tool. Go from a suspicious sign-in to the exact records behind it.</td>
+<td width="423" valign="top"><a href="https://github.com/and910805/cve-repro-2026"><b>2026 CVE labs</b></a><br>Docker labs that reproduce CVEs published in 2026, with vulnerable and patched versions side by side.</td>
+</tr>
+<tr>
+<td width="423" valign="top"><a href="https://github.com/and910805/APT29"><b>APT29 simulation</b></a><br>A controlled attack path based on <b>APT29 techniques</b>, covering credential access, lateral movement and persistence, for validating detection rules and practising incident response.</td>
+<td width="423" valign="top"><a href="https://github.com/and910805/MLSecOps-Toolkit"><b>Adversarial AI research</b></a><br>Uses the <b>Adversarial Robustness Toolbox</b> to generate adversarial samples, evaluate model resilience and explore practical mitigations.</td>
+</tr>
+</table>
 
 ## Milestones
 
-- 🏆 Completed the **2025 iThome Ironman** challenge with a cybersecurity series.
-- 🥈 Earned **EC-Council CEH Master** and ranked **#2 worldwide in March 2026** on the [EC-Council Global Ethical Hacking Leaderboard – March 2026](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png).
-- 💻 Ranked in the **top 2.3%** of Taiwan's CPE programming examination.
-- 🎓 Participated in **AIS3 EOF**, AIS3 Club, and NCPC; served as a university cybersecurity club leader and instructor.
-- 📄 Contributed to a research paper presented at **TANET & NCS 2023**.
-
-## Tech Stack
-
-### Security
-
-![Vulnerability Management](https://img.shields.io/badge/Vulnerability_Management-8B0000?style=flat-square)
-![CVE](https://img.shields.io/badge/CVE-Coordination-7D3C98?style=flat-square)
-![EDR](https://img.shields.io/badge/EDR-Detection_%26_Response-0B5394?style=flat-square)
-![SIEM](https://img.shields.io/badge/SIEM-Log_Analysis-134F5C?style=flat-square)
-![ISO 27001](https://img.shields.io/badge/ISO_27001-ISMS-2E7D32?style=flat-square)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-FF0000?style=flat-square)
-![CEH](https://img.shields.io/badge/CEH-v13-C62828?style=flat-square&logo=hackaday&logoColor=white)
-![Nessus](https://img.shields.io/badge/Nessus-00C176?style=flat-square)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-005C84?style=flat-square&logo=gnuprivacyguard&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![OpenVAS](https://img.shields.io/badge/OpenVAS-339933?style=flat-square&logo=securityscorecard&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-000000?style=flat-square&logo=metasploit&logoColor=white)
-
-### Development & Automation
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### Cloud, Platforms & Systems
-
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="100%" alt="Eric's GitHub contribution overview" src="./profile-summary-card-output/2077/0-profile-details.svg" />
-
-<img width="49%" alt="Top languages by repository" src="./profile-summary-card-output/2077/1-repos-per-language.svg" />
-<img width="49%" alt="Top languages by commit" src="./profile-summary-card-output/2077/2-most-commit-language.svg" />
-
-<img width="49%" alt="Eric's GitHub statistics" src="./profile-summary-card-output/2077/3-stats.svg" />
-<img width="49%" alt="Eric's productive commit time in UTC+8" src="./profile-summary-card-output/2077/4-productive-time.svg" />
-
-<sub>Generated daily from public GitHub activity · Time zone: Asia/Taipei (UTC+8)</sub>
-
-</div>
-
-## Certifications
+- **EC-Council CEH Master**, ranked **#2 worldwide in March 2026** on the [EC-Council Global Ethical Hacking Leaderboard](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png).
+- Completed the **2025 iThome Ironman** challenge with a cybersecurity series.
+- Ranked in the **top 2.3%** of Taiwan's CPE programming examination.
+- Participated in **AIS3 EOF**, AIS3 Club, and NCPC; served as a university cybersecurity club leader and instructor.
+- Contributed to a research paper presented at **TANET & NCS 2023**.
 
 <details>
-<summary><strong>View certifications & badges</strong></summary>
+<summary><b>View certificates and badges</b></summary>
 <br>
-
 <p align="center">
-  <img width="760" alt="Cybersecurity certification" src="https://github.com/user-attachments/assets/ac86db88-8356-4637-bd00-9fb15e793a01" />
+  <img width="760" alt="Cybersecurity certification" src="https://github.com/user-attachments/assets/ac86db88-8356-4637-bd00-9fb15e793a01">
   <br><br>
-  <img width="760" alt="EC-Council CEH Master Certificate" src="./ECC-CEHMaster-Certificate.png" />
+  <img width="760" alt="EC-Council CEH Master Certificate" src="./ECC-CEHMaster-Certificate.png">
   <br><br>
-  <img width="180" alt="Cybersecurity badge" src="https://github.com/user-attachments/assets/22d1cb19-2d34-4d4b-9644-ef02a0e00c01" />
+  <img width="180" alt="Cybersecurity badge" src="https://github.com/user-attachments/assets/22d1cb19-2d34-4d4b-9644-ef02a0e00c01">
 </p>
-
 </details>
 
----
+## What I Work With
 
-<div align="center">
+- **Vulnerability research:** analyze and validate vulnerabilities, coordinate remediation, and support responsible CVE disclosure.
+- **Security operations:** monitor and manage firewall, EDR, AV, Exchange and security events; improve detection and response workflows.
+- **Security governance:** support ISO 27001 and ISMS operations, including risk assessments, audits, policies and remediation tracking.
+- **Attack-informed defense:** apply MITRE ATT&CK, vulnerability scanning and controlled attack simulations to strengthen defensive controls.
 
-### Let's build something secure—and useful.
+<table>
+<tr><td width="150"><b>Security</b></td><td width="696"><code>Vulnerability&nbsp;Management</code> <code>CVE&nbsp;Coordination</code> <code>MITRE&nbsp;ATT&amp;CK</code> <code>EDR</code> <code>SIEM</code> <code>ISO&nbsp;27001&nbsp;/&nbsp;ISMS</code> <code>Nessus</code> <code>OpenVAS</code> <code>OWASP&nbsp;ZAP</code> <code>Nmap</code> <code>Wireshark</code> <code>Metasploit</code> <code>Kali&nbsp;Linux</code></td></tr>
+<tr><td width="150"><b>Development</b></td><td width="696"><code>Python</code> <code>Streamlit</code> <code>Shell</code> <code>JavaScript</code> <code>TypeScript</code> <code>React</code> <code>HTML</code> <code>CSS</code></td></tr>
+<tr><td width="150"><b>Platforms</b></td><td width="696"><code>Microsoft&nbsp;Azure</code> <code>Microsoft&nbsp;365</code> <code>Docker</code> <code>Git</code> <code>GitHub</code> <code>Linux</code> <code>Windows</code></td></tr>
+</table>
 
-[Portfolio](https://eric-s-dev-site.kuanlin.pro/) · [iThome](https://ithelp.ithome.com.tw/users/20171891/ironman/8352) · [Email](mailto:goole910805@gmail.com)
+## GitHub Activity
 
-</div>
+<img width="100%" alt="Eric's GitHub contribution overview" src="./profile-summary-card-output/2077/0-profile-details.svg">
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00D9F5,100:00F5A0&height=110&section=footer)
+<details>
+<summary><b>More statistics</b></summary>
+<br>
+<img width="49%" alt="Top languages by repository" src="./profile-summary-card-output/2077/1-repos-per-language.svg">
+<img width="49%" alt="Top languages by commit" src="./profile-summary-card-output/2077/2-most-commit-language.svg">
+<img width="49%" alt="Eric's GitHub statistics" src="./profile-summary-card-output/2077/3-stats.svg">
+<img width="49%" alt="Eric's productive commit time in UTC+8" src="./profile-summary-card-output/2077/4-productive-time.svg">
+<br>
+<sub>Generated daily from public GitHub activity, time zone Asia/Taipei (UTC+8)</sub>
+</details>

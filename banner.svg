@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+<title id="t">Eric Zhuang 莊冠霖, Cybersecurity Engineer</title>
+<desc id="d">An event log is read line by line. One record is damaged, and reading continues after it.</desc>
+<style>
+.n{font:700 76px "Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#F2F7F5;letter-spacing:-1.5px}
+.z{font:700 34px "PingFang TC","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC",sans-serif;fill:#8FE3D0}
+.r{font:400 26px "Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#C3D3CF}
+.o{font:400 13px ui-monospace,Consolas,Menlo,monospace;fill:#7F9A95}
+.b{fill:#3E615C}.k{fill:#2FD6B5}.x{fill:#FF5C6C}.xo{fill:#FF8A96}
+.l{animation:in .35s ease-out backwards}
+@keyframes in{from{opacity:.12}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.l{animation:none}}
+</style>
+<rect width="1200" height="320" rx="14" fill="#10211F"/>
+<text class="n" x="60" y="146">Eric Zhuang</text>
+<text class="z" x="63" y="202">莊冠霖</text>
+<text class="r" x="63" y="250">Cybersecurity Engineer</text>
+<g class="l" style="animation-delay:0.15s">
+<text class="o" x="690" y="55">001200</text>
+<rect class="k" x="762" y="44" width="84" height="12" rx="2"/>
+<rect class="b" x="855" y="44" width="84" height="12" rx="2"/>
+<rect class="b" x="948" y="44" width="112" height="12" rx="2"/>
+<rect class="b" x="1069" y="44" width="71" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:0.28s">
+<text class="o" x="690" y="77">0012A0</text>
+<rect class="k" x="762" y="66" width="26" height="12" rx="2"/>
+<rect class="b" x="797" y="66" width="40" height="12" rx="2"/>
+<rect class="b" x="846" y="66" width="26" height="12" rx="2"/>
+<rect class="b" x="881" y="66" width="84" height="12" rx="2"/>
+<rect class="b" x="974" y="66" width="112" height="12" rx="2"/>
+<rect class="b" x="1095" y="66" width="45" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:0.41s">
+<text class="o" x="690" y="99">001328</text>
+<rect class="k" x="762" y="88" width="26" height="12" rx="2"/>
+<rect class="b" x="797" y="88" width="40" height="12" rx="2"/>
+<rect class="b" x="846" y="88" width="84" height="12" rx="2"/>
+<rect class="b" x="939" y="88" width="112" height="12" rx="2"/>
+<rect class="b" x="1060" y="88" width="80" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:0.54s">
+<text class="o" x="690" y="121">0013F0</text>
+<rect class="k" x="762" y="110" width="84" height="12" rx="2"/>
+<rect class="b" x="855" y="110" width="26" height="12" rx="2"/>
+<rect class="b" x="890" y="110" width="58" height="12" rx="2"/>
+<rect class="b" x="957" y="110" width="112" height="12" rx="2"/>
+<rect class="b" x="1078" y="110" width="26" height="12" rx="2"/>
+<rect class="b" x="1113" y="110" width="27" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:0.67s">
+<text class="o" x="690" y="143">0014B8</text>
+<rect class="k" x="762" y="132" width="26" height="12" rx="2"/>
+<rect class="b" x="797" y="132" width="26" height="12" rx="2"/>
+<rect class="b" x="832" y="132" width="58" height="12" rx="2"/>
+<rect class="b" x="899" y="132" width="26" height="12" rx="2"/>
+<rect class="b" x="934" y="132" width="26" height="12" rx="2"/>
+<rect class="b" x="969" y="132" width="26" height="12" rx="2"/>
+<rect class="b" x="1004" y="132" width="84" height="12" rx="2"/>
+<rect class="b" x="1097" y="132" width="43" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:0.80s">
+<text class="o xo" x="690" y="165">001580</text>
+<rect class="x" x="762" y="154" width="34" height="12" rx="2"/>
+<rect class="x" x="812" y="159" width="12" height="12" rx="2"/>
+<rect class="x" x="833" y="150" width="22" height="12" rx="2"/>
+<rect class="x" x="871" y="160" width="8" height="12" rx="2"/>
+<rect class="x" x="895" y="157" width="46" height="12" rx="2"/>
+<rect class="x" x="950" y="149" width="10" height="12" rx="2"/>
+<rect class="x" x="976" y="156" width="18" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:1.38s">
+<text class="o" x="690" y="187">001620</text>
+<rect class="k" x="762" y="176" width="40" height="12" rx="2"/>
+<rect class="b" x="811" y="176" width="26" height="12" rx="2"/>
+<rect class="b" x="846" y="176" width="84" height="12" rx="2"/>
+<rect class="b" x="939" y="176" width="112" height="12" rx="2"/>
+<rect class="b" x="1060" y="176" width="80" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:1.51s">
+<text class="o" x="690" y="209">0016C0</text>
+<rect class="k" x="762" y="198" width="84" height="12" rx="2"/>
+<rect class="b" x="855" y="198" width="26" height="12" rx="2"/>
+<rect class="b" x="890" y="198" width="40" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:1.64s">
+<text class="o" x="690" y="231">001788</text>
+<rect class="k" x="762" y="220" width="26" height="12" rx="2"/>
+<rect class="b" x="797" y="220" width="84" height="12" rx="2"/>
+<rect class="b" x="890" y="220" width="112" height="12" rx="2"/>
+<rect class="b" x="1011" y="220" width="26" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:1.77s">
+<text class="o" x="690" y="253">001828</text>
+<rect class="k" x="762" y="242" width="40" height="12" rx="2"/>
+<rect class="b" x="811" y="242" width="26" height="12" rx="2"/>
+<rect class="b" x="846" y="242" width="58" height="12" rx="2"/>
+<rect class="b" x="913" y="242" width="84" height="12" rx="2"/>
+</g>
+<g class="l" style="animation-delay:1.90s">
+<text class="o" x="690" y="275">0018B0</text>
+<rect class="k" x="762" y="264" width="40" height="12" rx="2"/>
+<rect class="b" x="811" y="264" width="40" height="12" rx="2"/>
+<rect class="b" x="860" y="264" width="58" height="12" rx="2"/>
+<rect class="b" x="927" y="264" width="84" height="12" rx="2"/>
+</g>
+</svg>
