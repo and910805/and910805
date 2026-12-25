@@ -13,7 +13,8 @@ I'm a cybersecurity engineer with hands-on experience in vulnerability research 
 <sub>Click a heading to open or close a section.</sub>
 
 <details>
-<summary><h2>Open Source Contributions</h2></summary>
+<summary><b>Open Source Contributions</b></summary>
+<br>
 
 <a href="https://github.com/search?type=pullrequests&q=type%3Apr%20is%3Amerged%20author%3Aand910805%20-user%3Aand910805"><img alt="merged pull requests" src="https://img.shields.io/github/issues-search?query=type%3Apr%20is%3Amerged%20author%3Aand910805%20-user%3Aand910805&label=merged%20pull%20requests&style=for-the-badge&labelColor=10211F&color=0F8F78"></a>
 
@@ -86,7 +87,8 @@ Fixes and features merged into projects maintained by other people. More are [in
 </details>
 
 <details open>
-<summary><h2>My Projects</h2></summary>
+<summary><b>My Projects</b></summary>
+<br>
 
 <table>
 <tr>
@@ -106,7 +108,8 @@ Fixes and features merged into projects maintained by other people. More are [in
 </details>
 
 <details open>
-<summary><h2>Milestones</h2></summary>
+<summary><b>Milestones</b></summary>
+<br>
 
 - **EC-Council CEH Master**, ranked **#2 worldwide in March 2026** on the [EC-Council Global Ethical Hacking Leaderboard](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png).
 - Completed the **2025 iThome Ironman** challenge with a cybersecurity series.
@@ -117,7 +120,8 @@ Fixes and features merged into projects maintained by other people. More are [in
 </details>
 
 <details>
-<summary><h2>Certificates and badges</h2></summary>
+<summary><b>Certificates and badges</b></summary>
+<br>
 
 <p align="center">
   <img width="760" alt="Cybersecurity certification" src="https://github.com/user-attachments/assets/ac86db88-8356-4637-bd00-9fb15e793a01">
@@ -130,7 +134,8 @@ Fixes and features merged into projects maintained by other people. More are [in
 </details>
 
 <details>
-<summary><h2>What I Work With</h2></summary>
+<summary><b>What I Work With</b></summary>
+<br>
 
 - **Vulnerability research:** analyze and validate vulnerabilities, coordinate remediation, and support responsible CVE disclosure.
 - **Security operations:** monitor and manage firewall, EDR, AV, Exchange and security events; improve detection and response workflows.
@@ -146,7 +151,8 @@ Fixes and features merged into projects maintained by other people. More are [in
 </details>
 
 <details>
-<summary><h2>GitHub Activity</h2></summary>
+<summary><b>GitHub Activity</b></summary>
+<br>
 
 <img width="100%" alt="GitHub contribution overview" src="./profile-summary-card-output/2077/0-profile-details.svg">
 

@@ -13,7 +13,8 @@
 <sub>點標題可以展開或收合各個段落。</sub>
 
 <details>
-<summary><h2>開源貢獻</h2></summary>
+<summary><b>開源貢獻</b></summary>
+<br>
 
 <a href="https://github.com/search?type=pullrequests&q=type%3Apr%20is%3Amerged%20author%3Aand910805%20-user%3Aand910805"><img alt="已合併的 PR" src="https://img.shields.io/github/issues-search?query=type%3Apr%20is%3Amerged%20author%3Aand910805%20-user%3Aand910805&label=%E5%B7%B2%E5%90%88%E4%BD%B5%E7%9A%84%20PR&style=for-the-badge&labelColor=10211F&color=0F8F78"></a>
 
@@ -86,7 +87,8 @@
 </details>
 
 <details open>
-<summary><h2>個人專案</h2></summary>
+<summary><b>個人專案</b></summary>
+<br>
 
 <table>
 <tr>
@@ -106,7 +108,8 @@
 </details>
 
 <details open>
-<summary><h2>里程碑</h2></summary>
+<summary><b>里程碑</b></summary>
+<br>
 
 - 取得 **EC-Council CEH Master**，並在 [EC-Council 全球道德駭客排行榜](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png)拿到 **2026 年 3 月全球第 2 名**。
 - 以資安系列文章完成 **2025 iThome 鐵人賽**。
@@ -117,7 +120,8 @@
 </details>
 
 <details>
-<summary><h2>證照與徽章</h2></summary>
+<summary><b>證照與徽章</b></summary>
+<br>
 
 <p align="center">
   <img width="760" alt="Cybersecurity certification" src="https://github.com/user-attachments/assets/ac86db88-8356-4637-bd00-9fb15e793a01">
@@ -130,7 +134,8 @@
 </details>
 
 <details>
-<summary><h2>專長與工具</h2></summary>
+<summary><b>專長與工具</b></summary>
+<br>
 
 - **弱點研究：** 分析與驗證弱點、協調修補，並協助負責任的 CVE 揭露。
 - **資安維運：** 監控與管理防火牆、EDR、防毒、Exchange 與資安事件，改善偵測與應變流程。
@@ -146,7 +151,8 @@
 </details>
 
 <details>
-<summary><h2>GitHub 活動</h2></summary>
+<summary><b>GitHub 活動</b></summary>
+<br>
 
 <img width="100%" alt="GitHub contribution overview" src="./profile-summary-card-output/2077/0-profile-details.svg">
 
