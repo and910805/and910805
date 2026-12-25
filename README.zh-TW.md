@@ -8,7 +8,7 @@
 
 **我的修正已合併到這些專案**
 
-<a href="https://github.com/Yamato-Security"><img src="https://github.com/Yamato-Security.png?size=80" width="40" height="40" alt="Yamato Security"></a> <a href="https://github.com/abrignoni/iLEAPP"><img src="https://github.com/abrignoni.png?size=80" width="40" height="40" alt="iLEAPP / ALEAPP"></a> <a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="https://raw.githubusercontent.com/GamehunterKaan/AutoPWN-Suite/HEAD/images/logo.png" width="40" height="40" alt="AutoPWN Suite"></a> <a href="https://github.com/OpenCTI-Platform/connectors"><img src="https://github.com/OpenCTI-Platform.png?size=80" width="40" height="40" alt="OpenCTI Connectors"></a> <a href="https://github.com/open-policy-agent/regal"><img src="https://github.com/open-policy-agent.png?size=80" width="40" height="40" alt="Regal"></a> <a href="https://github.com/bruin-data/ingestr"><img src="https://github.com/bruin-data.png?size=80" width="40" height="40" alt="ingestr"></a> <a href="https://github.com/amqp-node/amqplib"><img src="https://github.com/amqp-node.png?size=80" width="40" height="40" alt="amqplib"></a> <a href="https://github.com/merenlab/anvio"><img src="https://github.com/merenlab.png?size=80" width="40" height="40" alt="anvi&#39;o"></a> <a href="https://github.com/kahlan/kahlan"><img src="https://github.com/kahlan.png?size=80" width="40" height="40" alt="Kahlan"></a> <a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://github.com/chflame163.png?size=80" width="40" height="40" alt="ComfyUI LayerStyle Advance"></a>
+<a href="https://github.com/Yamato-Security"><img src="https://github.com/Yamato-Security.png?size=80" width="40" height="40" alt="Yamato Security"></a> <a href="https://github.com/abrignoni/iLEAPP"><img src="https://github.com/abrignoni.png?size=80" width="40" height="40" alt="iLEAPP / ALEAPP"></a> <a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="https://raw.githubusercontent.com/GamehunterKaan/AutoPWN-Suite/HEAD/images/logo.png" width="40" height="40" alt="AutoPWN Suite"></a> <a href="https://github.com/CERT-Polska/Artemis"><img src="https://github.com/CERT-Polska.png?size=80" width="40" height="40" alt="Artemis"></a> <a href="https://github.com/OpenCTI-Platform/connectors"><img src="https://github.com/OpenCTI-Platform.png?size=80" width="40" height="40" alt="OpenCTI Connectors"></a> <a href="https://github.com/open-policy-agent/regal"><img src="https://github.com/open-policy-agent.png?size=80" width="40" height="40" alt="Regal"></a> <a href="https://github.com/bruin-data/ingestr"><img src="https://github.com/bruin-data.png?size=80" width="40" height="40" alt="ingestr"></a> <a href="https://github.com/amqp-node/amqplib"><img src="https://github.com/amqp-node.png?size=80" width="40" height="40" alt="amqplib"></a> <a href="https://github.com/roundcube/roundcubemail"><img src="https://github.com/roundcube.png?size=80" width="40" height="40" alt="Roundcube"></a> <a href="https://github.com/magnussolution/magnusbilling"><img src="https://github.com/magnussolution.png?size=80" width="40" height="40" alt="MagnusBilling"></a> <a href="https://github.com/Nomadcxx/sysc-greet"><img src="https://github.com/Nomadcxx.png?size=80" width="40" height="40" alt="sysc-greet"></a> <a href="https://github.com/merenlab/anvio"><img src="https://github.com/merenlab.png?size=80" width="40" height="40" alt="anvi&#39;o"></a> <a href="https://github.com/kahlan/kahlan"><img src="https://github.com/kahlan.png?size=80" width="40" height="40" alt="Kahlan"></a> <a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://github.com/chflame163.png?size=80" width="40" height="40" alt="ComfyUI LayerStyle Advance"></a>
 
 <sub>點標題可以展開或收合各個段落。</sub>
 
@@ -38,7 +38,11 @@
 <table>
 <tr>
 <td width="270"><img src="https://raw.githubusercontent.com/GamehunterKaan/AutoPWN-Suite/HEAD/images/logo.png" width="36" height="36" alt=""><br><a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><b>AutoPWN Suite</b></a><br><sub>自動化弱點掃描工具</sub></td>
-<td width="576"><ul><li>依網頁宣告的編碼爬取頁面 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/219">#219</a></li><li>在 Windows 上依實際位址取得本機的掃描範圍 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/222">#222</a></li><li>重新驗證 Cookie 問題時，使用回報的那一項檢查 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/227">#227</a></li><li>之後只掃描網頁時，保留主機原有的連接埠與 CVE 結果 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/228">#228</a></li><li>其中一個目標掃描失敗時，繼續掃描其餘目標 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/229">#229</a></li></ul></td>
+<td width="576"><ul><li>依網頁宣告的編碼爬取頁面 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/219">#219</a></li><li>在 Windows 上依實際位址取得本機的掃描範圍 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/222">#222</a></li><li>重新驗證 Cookie 問題時，使用回報的那一項檢查 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/227">#227</a></li><li>之後只掃描網頁時，保留主機原有的連接埠與 CVE 結果 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/228">#228</a></li><li>其中一個目標掃描失敗時，繼續掃描其餘目標 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/229">#229</a></li><li>儀表板的設定檔與排程先寫入檔案，成功後才生效 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/230">#230</a></li><li>掃描到中風險以上的網頁問題時，儀表板也會發出通知 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/231">#231</a></li><li>只把這台電腦自己的位址標示為本機 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/232">#232</a></li><li>把主機逾時時間連同單位傳給 Nmap，較長的設定不再出錯 <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/233">#233</a></li></ul></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/CERT-Polska.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/CERT-Polska/Artemis"><b>Artemis</b></a><br><sub>CERT Polska 的模組化弱點掃描工具</sub></td>
+<td width="576">清除已刪除的分析所留下的工作紀錄 <a href="https://github.com/CERT-Polska/Artemis/pull/3798">#3798</a></td>
 </tr>
 <tr>
 <td width="270"><img src="https://github.com/OpenCTI-Platform.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/OpenCTI-Platform/connectors"><b>OpenCTI Connectors</b></a><br><sub>威脅情資平台</sub></td>
@@ -60,6 +64,18 @@
 <tr>
 <td width="270"><img src="https://github.com/amqp-node.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/amqp-node/amqplib"><b>amqplib</b></a><br><sub>Node.js 的 RabbitMQ 用戶端</sub></td>
 <td width="576">連線網址裡的帳號密碼改以 UTF-8 解碼，非英文字元也能正常使用 <a href="https://github.com/amqp-node/amqplib/pull/882">#882</a></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/roundcube.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/roundcube/roundcubemail"><b>Roundcube</b></a><br><sub>網頁郵件用戶端</sub></td>
+<td width="576">IMAP 回應裡的資料長度無效時就停止解析，不再從錯誤的位置繼續讀 <a href="https://github.com/roundcube/roundcubemail/pull/10553">#10553</a></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/magnussolution.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/magnussolution/magnusbilling"><b>MagnusBilling</b></a><br><sub>VoIP 業者的計費系統</sub></td>
+<td width="576">讓回撥、簡訊與付款頁面在 PHP 8 上恢復正常 <a href="https://github.com/magnussolution/magnusbilling/pull/778">#778</a></td>
+</tr>
+<tr>
+<td width="270"><img src="https://github.com/Nomadcxx.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/Nomadcxx/sysc-greet"><b>sysc-greet</b></a><br><sub>Linux（greetd）的登入畫面</sub></td>
+<td width="576">登入選單不再列出隱藏或程式未安裝的工作階段 <a href="https://github.com/Nomadcxx/sysc-greet/pull/166">#166</a></td>
 </tr>
 <tr>
 <td width="270"><img src="https://github.com/merenlab.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/merenlab/anvio"><b>anvi'o</b></a><br><sub>體學（'omics）資料分析平台</sub></td>
