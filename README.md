@@ -1,16 +1,23 @@
 <img src="./banner.svg" width="100%" alt="Eric Zhuang (莊冠霖), Cybersecurity Engineer">
 
-我是一名資安工程師，具備弱點研究與 CVE 協調、ISO 27001／ISMS、端點偵測與回應，以及企業資安維運經驗。我習慣同時站在攻擊者與防禦者的角度思考，並用 Python 將繁瑣流程變成可重複、可追蹤的自動化工具。
+<p align="right"><b>English</b> | <a href="./README.zh-TW.md">繁體中文</a></p>
 
 I'm a cybersecurity engineer with hands-on experience in vulnerability research and CVE coordination, ISO 27001/ISMS, endpoint detection and response, and enterprise security operations. I combine an attacker's perspective with a defender's discipline, and use Python to turn repetitive work into reliable, traceable automation.
 
-<a href="https://kuanlin.online/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F8F78?style=for-the-badge"></a> <a href="mailto:goole910805@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-33524D?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352"><img alt="2025 iThome 鐵人賽完賽文章" src="https://img.shields.io/badge/2025%20iThome%20%E9%90%B5%E4%BA%BA%E8%B3%BD-33524D?style=for-the-badge"></a>
+<a href="https://kuanlin.online/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F8F78?style=for-the-badge"></a> <a href="mailto:goole910805@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-33524D?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352"><img alt="2025 iThome Ironman" src="https://img.shields.io/badge/2025%20iThome%20Ironman-33524D?style=for-the-badge"></a>
 
-## Open Source Contributions
+**My fixes are merged into**
+
+<a href="https://github.com/Yamato-Security"><img src="https://github.com/Yamato-Security.png?size=80" width="40" height="40" alt="Yamato Security"></a> <a href="https://github.com/abrignoni/iLEAPP"><img src="https://github.com/abrignoni.png?size=80" width="40" height="40" alt="iLEAPP / ALEAPP"></a> <a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="https://raw.githubusercontent.com/GamehunterKaan/AutoPWN-Suite/HEAD/images/logo.png" width="40" height="40" alt="AutoPWN Suite"></a> <a href="https://github.com/OpenCTI-Platform/connectors"><img src="https://github.com/OpenCTI-Platform.png?size=80" width="40" height="40" alt="OpenCTI Connectors"></a> <a href="https://github.com/open-policy-agent/regal"><img src="https://github.com/open-policy-agent.png?size=80" width="40" height="40" alt="Regal"></a> <a href="https://github.com/bruin-data/ingestr"><img src="https://github.com/bruin-data.png?size=80" width="40" height="40" alt="ingestr"></a> <a href="https://github.com/amqp-node/amqplib"><img src="https://github.com/amqp-node.png?size=80" width="40" height="40" alt="amqplib"></a> <a href="https://github.com/merenlab/anvio"><img src="https://github.com/merenlab.png?size=80" width="40" height="40" alt="anvi&#39;o"></a> <a href="https://github.com/kahlan/kahlan"><img src="https://github.com/kahlan.png?size=80" width="40" height="40" alt="Kahlan"></a> <a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://github.com/chflame163.png?size=80" width="40" height="40" alt="ComfyUI LayerStyle Advance"></a>
+
+<sub>Click a heading to open or close a section.</sub>
+
+<details>
+<summary><h2>Open Source Contributions</h2></summary>
 
 <a href="https://github.com/search?type=pullrequests&q=type%3Apr%20is%3Amerged%20author%3Aand910805%20-user%3Aand910805"><img alt="merged pull requests" src="https://img.shields.io/github/issues-search?query=type%3Apr%20is%3Amerged%20author%3Aand910805%20-user%3Aand910805&label=merged%20pull%20requests&style=for-the-badge&labelColor=10211F&color=0F8F78"></a>
 
-Fixes and features merged into projects maintained by other people. More are [in review](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Aopen+author%3Aand910805+-user%3Aand910805).
+Fixes and features merged into projects maintained by other people. More are [in review](https://github.com/search?type=pullrequests&q=type%3Apr%20is%3Aopen%20author%3Aand910805%20-user%3Aand910805).
 
 #### Digital forensics and threat hunting
 
@@ -50,6 +57,10 @@ Fixes and features merged into projects maintained by other people. More are [in
 <td width="576">Keeps the decimals when arrays are loaded into PostgreSQL <code>numeric[]</code> columns <a href="https://github.com/bruin-data/ingestr/pull/1597">#1597</a></td>
 </tr>
 <tr>
+<td width="270"><img src="https://github.com/amqp-node.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/amqp-node/amqplib"><b>amqplib</b></a><br><sub>RabbitMQ client for Node.js</sub></td>
+<td width="576">Decodes the username and password in a connection URL as UTF-8, so non-English characters work <a href="https://github.com/amqp-node/amqplib/pull/882">#882</a></td>
+</tr>
+<tr>
 <td width="270"><img src="https://github.com/merenlab.png?size=80" width="36" height="36" alt=""><br><a href="https://github.com/merenlab/anvio"><b>anvi'o</b></a><br><sub>Analysis platform for 'omics data</sub></td>
 <td width="576">Brought back the lost switch for help tooltips in the interactive interface <a href="https://github.com/merenlab/anvio/pull/2955">#2955</a></td>
 </tr>
@@ -72,7 +83,10 @@ Fixes and features merged into projects maintained by other people. More are [in
 </tr>
 </table>
 
-## My Projects
+</details>
+
+<details open>
+<summary><h2>My Projects</h2></summary>
 
 <table>
 <tr>
@@ -89,7 +103,10 @@ Fixes and features merged into projects maintained by other people. More are [in
 </tr>
 </table>
 
-## Milestones
+</details>
+
+<details open>
+<summary><h2>Milestones</h2></summary>
 
 - **EC-Council CEH Master**, ranked **#2 worldwide in March 2026** on the [EC-Council Global Ethical Hacking Leaderboard](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png).
 - Completed the **2025 iThome Ironman** challenge with a cybersecurity series.
@@ -97,9 +114,11 @@ Fixes and features merged into projects maintained by other people. More are [in
 - Participated in **AIS3 EOF**, AIS3 Club, and NCPC; served as a university cybersecurity club leader and instructor.
 - Contributed to a research paper presented at **TANET & NCS 2023**.
 
+</details>
+
 <details>
-<summary><b>View certificates and badges</b></summary>
-<br>
+<summary><h2>Certificates and badges</h2></summary>
+
 <p align="center">
   <img width="760" alt="Cybersecurity certification" src="https://github.com/user-attachments/assets/ac86db88-8356-4637-bd00-9fb15e793a01">
   <br><br>
@@ -107,9 +126,11 @@ Fixes and features merged into projects maintained by other people. More are [in
   <br><br>
   <img width="180" alt="Cybersecurity badge" src="https://github.com/user-attachments/assets/22d1cb19-2d34-4d4b-9644-ef02a0e00c01">
 </p>
+
 </details>
 
-## What I Work With
+<details>
+<summary><h2>What I Work With</h2></summary>
 
 - **Vulnerability research:** analyze and validate vulnerabilities, coordinate remediation, and support responsible CVE disclosure.
 - **Security operations:** monitor and manage firewall, EDR, AV, Exchange and security events; improve detection and response workflows.
@@ -122,17 +143,16 @@ Fixes and features merged into projects maintained by other people. More are [in
 <tr><td width="150"><b>Platforms</b></td><td width="696"><code>Microsoft&nbsp;Azure</code> <code>Microsoft&nbsp;365</code> <code>Docker</code> <code>Git</code> <code>GitHub</code> <code>Linux</code> <code>Windows</code></td></tr>
 </table>
 
-## GitHub Activity
-
-<img width="100%" alt="Eric's GitHub contribution overview" src="./profile-summary-card-output/2077/0-profile-details.svg">
+</details>
 
 <details>
-<summary><b>More statistics</b></summary>
-<br>
-<img width="49%" alt="Top languages by repository" src="./profile-summary-card-output/2077/1-repos-per-language.svg">
-<img width="49%" alt="Top languages by commit" src="./profile-summary-card-output/2077/2-most-commit-language.svg">
-<img width="49%" alt="Eric's GitHub statistics" src="./profile-summary-card-output/2077/3-stats.svg">
-<img width="49%" alt="Eric's productive commit time in UTC+8" src="./profile-summary-card-output/2077/4-productive-time.svg">
-<br>
+<summary><h2>GitHub Activity</h2></summary>
+
+<img width="100%" alt="GitHub contribution overview" src="./profile-summary-card-output/2077/0-profile-details.svg">
+
+<img width="49%" alt="Top languages by repository" src="./profile-summary-card-output/2077/1-repos-per-language.svg"> <img width="49%" alt="Top languages by commit" src="./profile-summary-card-output/2077/2-most-commit-language.svg">
+<img width="49%" alt="GitHub statistics" src="./profile-summary-card-output/2077/3-stats.svg"> <img width="49%" alt="Commit time in UTC+8" src="./profile-summary-card-output/2077/4-productive-time.svg">
+
 <sub>Generated daily from public GitHub activity, time zone Asia/Taipei (UTC+8)</sub>
+
 </details>
