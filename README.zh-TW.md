@@ -1,9 +1,9 @@
 <img src="./assets/taipei-nights.gif?v=2" width="100%" alt="莊冠霖 Eric Chuang｜產品資安工程師｜台北 101 像素夜景">
 
-<h3 align="center">CEH Master　<a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png">全球第 2 名</a>　2026 年 3 月</h3>
+<h3 align="center">CEH Master &nbsp;<a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png">全球第 2 名</a> · 2026&nbsp;年&nbsp;3&nbsp;月</h3>
 
 <p align="center">
-<a href="https://kuanlin.online/">個人網站</a>　·　<a href="#我的作品">作品</a>　·　<a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352">鐵人賽</a>　·　<a href="mailto:goole910805@gmail.com">聯絡我</a>　·　<a href="./README.md">English</a>
+<a href="https://kuanlin.online/">個人網站</a> · <a href="#我的作品">作品</a> · <a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352">鐵人賽</a> · <a href="mailto:goole910805@gmail.com">聯絡我</a> · <a href="./README.md">English</a>
 </p>
 
 <p align="center">
@@ -18,29 +18,25 @@
 
 ## 我的作品
 
-我在台灣做產品資安與 CVE 協調。我的研究筆記會列出比對的版本，以及判斷修補是否生效的依據。
+我在台灣做產品資安與 CVE 協調。研究筆記裡列出比對過的版本，也記下判斷修補是否生效的依據。
 
 ### CVE 研究與修補
 
 <table>
 <tr>
-<td colspan="2" width="868" valign="top">
-<a href="https://github.com/and910805/cve-repro-2026"><img src="./assets/projects/cve.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE 研究紀錄</a></b><br><sub>70 個案例 · Docker</sub><br clear="left"><br>
-我整理了 70 個公開 CVE，逐案記錄哪些差異來自修補，哪些取決於部署設定。
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/cve-repro-2026"><img src="./assets/projects/cve.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE 研究紀錄</a></b>　<sub>70 個案例 · Docker</sub><br>
+逐案比對修補前後的版本，另行註明哪些結果取決於部署設定。</td>
 </tr>
 <tr>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img src="./assets/projects/nessus.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus 儀表板</a></b><br><sub>Python · Streamlit</sub><br clear="left"><br>
-比對兩次掃描，看出哪些項目已排除、哪些又出現了。 <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">查看畫面 →</a>
-</td>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/vulnerability-patching"><img src="./assets/projects/patches.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/vulnerability-patching">弱點修補紀錄</a></b><br><sub>Markdown</sub><br clear="left"><br>
-每筆紀錄都保留負責人、修補時間，以及確認可以結案的證據。 <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">每日紀錄 →</a>
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img src="./assets/projects/nessus.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus 儀表板</a></b>　<sub>Python · Streamlit</sub><br>
+比對兩次掃描，看出哪些項目已排除、哪些又出現了。 <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">查看畫面 →</a></td>
+</tr>
+<tr>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/vulnerability-patching"><img src="./assets/projects/patches.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/vulnerability-patching">弱點修補紀錄</a></b>　<sub>Markdown</sub><br>
+每筆紀錄都保留負責人、修補時間，以及確認可以結案的證據。 <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">每日紀錄 →</a></td>
 </tr>
 </table>
 
@@ -48,23 +44,19 @@
 
 <table>
 <tr>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/eventlens"><img src="./assets/projects/eventlens.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/eventlens">EventLens</a></b><br><sub>Go · Windows</sub><br clear="left"><br>
-從一次 Windows 登入追查到原始主機、時間和事件紀錄。 <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">證據畫面 →</a>
-</td>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/mini-edr"><img src="./assets/projects/edr.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b><br><sub>Go · eBPF</sub><br clear="left"><br>
-收到 Linux 容器告警後，沿著程序樹找到最初啟動它的服務。 <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">事件範例 →</a>
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/eventlens"><img src="./assets/projects/eventlens.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/eventlens">EventLens</a></b>　<sub>Go · Windows</sub><br>
+從一次 Windows 登入追查到原始主機、時間和事件紀錄。 <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">證據畫面 →</a></td>
 </tr>
 <tr>
-<td colspan="2" width="868" valign="top">
-<a href="https://github.com/and910805/incident-response-lab-notes"><img src="./assets/projects/incident.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/incident-response-lab-notes">事件應變演練筆記</a></b><br><sub>AWS · CloudTrail</sub><br clear="left"><br>
-下載站突然出現一連串 HTTP 500。在這場演練中，我用 CloudTrail 和部署紀錄追查到遭覆寫的 S3 物件。 <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">閱讀筆記 →</a>
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/mini-edr"><img src="./assets/projects/edr.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b>　<sub>Go · eBPF</sub><br>
+收到 Linux 容器告警後，沿著程序樹找到最初啟動它的服務。 <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">事件範例 →</a></td>
+</tr>
+<tr>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/incident-response-lab-notes"><img src="./assets/projects/incident.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/incident-response-lab-notes">事件應變演練筆記</a></b>　<sub>AWS · CloudTrail</sub><br>
+下載站突然出現一連串 HTTP 500。在這場演練中，我用 CloudTrail 和部署紀錄追查到遭覆寫的 S3 物件。 <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">閱讀筆記 →</a></td>
 </tr>
 </table>
 
@@ -72,16 +64,14 @@
 
 <table>
 <tr>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/QuotaDock"><img src="./assets/projects/quota.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b><br><sub>Windows</sub><br clear="left"><br>
-在桌面查看 Codex 和 Claude Code 還剩多少額度、何時重置。
-</td>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/SnipTag"><img src="./assets/projects/snip.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b><br><sub>Windows</sub><br clear="left"><br>
-替整組截圖取一次檔名，後續截圖就會自動編號儲存。
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/QuotaDock"><img src="./assets/projects/quota.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b>　<sub>Windows</sub><br>
+在桌面查看 Codex 和 Claude Code 還剩多少額度、何時重置。</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/SnipTag"><img src="./assets/projects/snip.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b>　<sub>Windows</sub><br>
+替整組截圖取一次檔名，後續截圖就會自動編號儲存。</td>
 </tr>
 </table>
 

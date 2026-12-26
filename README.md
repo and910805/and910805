@@ -1,9 +1,9 @@
 <img src="./assets/taipei-nights.gif?v=2" width="100%" alt="Eric Chuang (莊冠霖) · Product Security Engineer · Taipei 101 at night">
 
-<h3 align="center">CEH Master　<a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png">#2 worldwide</a>　March 2026</h3>
+<h3 align="center">CEH Master &nbsp;<a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png">#2 worldwide</a> · Mar&nbsp;2026</h3>
 
 <p align="center">
-<a href="https://kuanlin.online/">Portfolio</a>　·　<a href="#projects-i-build">Projects</a>　·　<a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352">iThome</a>　·　<a href="mailto:goole910805@gmail.com">Email</a>　·　<a href="./README.zh-TW.md">繁體中文</a>
+<a href="https://kuanlin.online/">Portfolio</a> · <a href="#projects-i-build">Projects</a> · <a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352">iThome</a> · <a href="mailto:goole910805@gmail.com">Email</a> · <a href="./README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center">
@@ -18,29 +18,25 @@
 
 ## Projects I build
 
-I work on product security and CVE coordination in Taiwan. My case notes show which versions I compared and how I checked the result.
+I work on product security and CVE coordination in Taiwan. My notes cover the versions I compared and how I verified each fix.
 
 ### CVE research and remediation
 
 <table>
 <tr>
-<td colspan="2" width="868" valign="top">
-<a href="https://github.com/and910805/cve-repro-2026"><img src="./assets/projects/cve.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE Research Lab</a></b><br><sub>70 cases · Docker</sub><br clear="left"><br>
-I documented 70 public CVEs, separating changes I could trace to a patch from those that depended on configuration.
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/cve-repro-2026"><img src="./assets/projects/cve.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE Research Lab</a></b>　<sub>70 cases · Docker</sub><br>
+I compared affected and patched versions and documented when the result depended on configuration.</td>
 </tr>
 <tr>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img src="./assets/projects/nessus.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b><br><sub>Python · Streamlit</sub><br clear="left"><br>
-Compare two scans to see which findings disappeared, which returned and which need a second look. <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">Dashboard →</a>
-</td>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/vulnerability-patching"><img src="./assets/projects/patches.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/vulnerability-patching">Patching Log</a></b><br><sub>Markdown</sub><br clear="left"><br>
-Each entry records who owns a fix, when it was applied and what evidence closed the ticket. <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">Log entries →</a>
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img src="./assets/projects/nessus.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b>　<sub>Python · Streamlit</sub><br>
+Compare two scans to see which findings disappeared, which returned and which need a second look. <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">Dashboard →</a></td>
+</tr>
+<tr>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/vulnerability-patching"><img src="./assets/projects/patches.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/vulnerability-patching">Patching Log</a></b>　<sub>Markdown</sub><br>
+Each entry records who owns a fix, when it was applied and what evidence closed the ticket. <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">Log entries →</a></td>
 </tr>
 </table>
 
@@ -48,23 +44,19 @@ Each entry records who owns a fix, when it was applied and what evidence closed 
 
 <table>
 <tr>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/eventlens"><img src="./assets/projects/eventlens.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/eventlens">EventLens</a></b><br><sub>Go · Windows</sub><br clear="left"><br>
-Trace a Windows sign-in back to the original host, timestamps and event records. <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">Evidence view →</a>
-</td>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/mini-edr"><img src="./assets/projects/edr.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b><br><sub>Go · eBPF</sub><br clear="left"><br>
-Follow the process tree from a Linux container alert to the service that started it. <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">Sample event →</a>
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/eventlens"><img src="./assets/projects/eventlens.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/eventlens">EventLens</a></b>　<sub>Go · Windows</sub><br>
+Trace a Windows sign-in back to the original host, timestamps and event records. <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">Evidence view →</a></td>
 </tr>
 <tr>
-<td colspan="2" width="868" valign="top">
-<a href="https://github.com/and910805/incident-response-lab-notes"><img src="./assets/projects/incident.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b><br><sub>AWS · CloudTrail</sub><br clear="left"><br>
-A download site starts returning HTTP 500. In this exercise I used CloudTrail and deployment logs to trace the outage to an overwritten S3 object. <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">Case notes in Chinese →</a>
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/mini-edr"><img src="./assets/projects/edr.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b>　<sub>Go · eBPF</sub><br>
+Follow the process tree from a Linux container alert to the service that started it. <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">Sample event →</a></td>
+</tr>
+<tr>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/incident-response-lab-notes"><img src="./assets/projects/incident.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b>　<sub>AWS · CloudTrail</sub><br>
+A download site starts returning HTTP 500. In this exercise I used CloudTrail and deployment logs to trace the outage to an overwritten S3 object. <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">Case notes in Chinese →</a></td>
 </tr>
 </table>
 
@@ -72,16 +64,14 @@ A download site starts returning HTTP 500. In this exercise I used CloudTrail an
 
 <table>
 <tr>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/QuotaDock"><img src="./assets/projects/quota.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b><br><sub>Windows</sub><br clear="left"><br>
-See how much Codex and Claude Code quota is left and when it resets.
-</td>
-<td width="434" valign="top">
-<a href="https://github.com/and910805/SnipTag"><img src="./assets/projects/snip.svg" width="42" height="42" align="left" alt=""></a>
-<b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b><br><sub>Windows</sub><br clear="left"><br>
-Name a screenshot series once. SnipTag numbers each capture as you go.
-</td>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/QuotaDock"><img src="./assets/projects/quota.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b>　<sub>Windows</sub><br>
+See how much Codex and Claude Code quota is left and when it resets.</td>
+</tr>
+<tr>
+<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/SnipTag"><img src="./assets/projects/snip.svg" width="42" alt=""></a></td>
+<td><b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b>　<sub>Windows</sub><br>
+Name a screenshot series once. SnipTag numbers each capture as you go.</td>
 </tr>
 </table>
 
