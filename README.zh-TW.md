@@ -1,15 +1,13 @@
 <img src="./assets/taipei-nights.gif?v=2" width="100%" alt="莊冠霖 Eric Chuang｜產品資安工程師｜台北 101 像素夜景">
 
+<h3 align="center">CEH Master　<a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png">全球第 2 名</a>　2026 年 3 月</h3>
+
 <p align="center">
-<a href="https://kuanlin.online/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-086876?style=for-the-badge"></a> <a href="mailto:goole910805@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-253761?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a> <a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352"><img alt="iThome Ironman" src="https://img.shields.io/badge/iThome%20Ironman-503991?style=for-the-badge"></a> <a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png"><img alt="CEH Master" src="https://img.shields.io/badge/CEH%20Master-A82D62?style=for-the-badge"></a>
+<a href="https://kuanlin.online/">個人網站</a>　·　<a href="#我的作品">作品</a>　·　<a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352">鐵人賽</a>　·　<a href="mailto:goole910805@gmail.com">聯絡我</a>　·　<a href="./README.md">English</a>
 </p>
 
 <p align="center">
-<a href="./README.md">English</a>　·　<b>繁體中文</b>　·　<a href="#我的作品">CVE 與作品 ↓</a>
-</p>
-
-<p align="center">
-我提交的 <b><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">35 筆 PR</a></b> 已獲 <b>25 個外部公開專案</b> 合併
+<b><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">35 筆已合併 PR</a></b> 分布在 <b>25 個外部公開專案</b>　<a href="#開源貢獻">查看開源貢獻 ↓</a>
 </p>
 
 <p align="center">
@@ -18,9 +16,78 @@
 <a href="https://github.com/kahlan/kahlan"><img src="https://avatars.githubusercontent.com/u/22293566?v=4&amp;s=120" width="52" alt="kahlan" title="Kahlan"></a> &nbsp; <a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://avatars.githubusercontent.com/u/130118553?v=4&amp;s=120" width="52" alt="chflame163" title="ComfyUI LayerStyle Advance"></a> &nbsp; <a href="https://github.com/merenlab/anvio"><img src="https://avatars.githubusercontent.com/u/22106511?v=4&amp;s=120" width="52" alt="merenlab" title="anvi’o"></a> &nbsp; <a href="https://github.com/roundcube/roundcubemail"><img src="https://avatars.githubusercontent.com/u/1432918?v=4&amp;s=120" width="52" alt="roundcube" title="Roundcube"></a> &nbsp; <a href="https://github.com/rebeccapanel/Rebecca"><img src="https://avatars.githubusercontent.com/u/240171549?v=4&amp;s=120" width="52" alt="rebeccapanel" title="Rebecca"></a> &nbsp; <a href="https://github.com/ayuayue/PiDeck"><img src="https://avatars.githubusercontent.com/u/44837611?v=4&amp;s=120" width="52" alt="ayuayue" title="PiDeck"></a> &nbsp; <a href="https://github.com/snoww/loa-logs"><img src="https://avatars.githubusercontent.com/u/33789437?v=4&amp;s=120" width="52" alt="snoww" title="loa-logs"></a> &nbsp; <a href="https://github.com/Nomadcxx/sysc-greet"><img src="https://avatars.githubusercontent.com/u/143774106?v=4&amp;s=120" width="52" alt="Nomadcxx" title="sysc-greet"></a> &nbsp; <a href="https://github.com/luskaner/ageServer"><img src="https://avatars.githubusercontent.com/u/1903842?v=4&amp;s=120" width="52" alt="luskaner" title="ageServer"></a> &nbsp; <a href="https://github.com/magnussolution/magnusbilling"><img src="https://avatars.githubusercontent.com/u/17835020?v=4&amp;s=120" width="52" alt="magnussolution" title="MagnusBilling"></a>
 </p>
 
+## 我的作品
+
+我在台灣做產品資安與 CVE 協調。我的研究筆記會列出比對的版本，以及判斷修補是否生效的依據。
+
+### CVE 研究與修補
+
+<table>
+<tr>
+<td colspan="2" width="868" valign="top">
+<a href="https://github.com/and910805/cve-repro-2026"><img src="./assets/projects/cve.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE 研究紀錄</a></b><br><sub>70 個案例 · Docker</sub><br clear="left"><br>
+我整理了 70 個公開 CVE，逐案記錄哪些差異來自修補，哪些取決於部署設定。
+</td>
+</tr>
+<tr>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img src="./assets/projects/nessus.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus 儀表板</a></b><br><sub>Python · Streamlit</sub><br clear="left"><br>
+比對兩次掃描，看出哪些項目已排除、哪些又出現了。 <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">查看畫面 →</a>
+</td>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/vulnerability-patching"><img src="./assets/projects/patches.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/vulnerability-patching">弱點修補紀錄</a></b><br><sub>Markdown</sub><br clear="left"><br>
+每筆紀錄都保留負責人、修補時間，以及確認可以結案的證據。 <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">每日紀錄 →</a>
+</td>
+</tr>
+</table>
+
+### 威脅偵測與事件應變
+
+<table>
+<tr>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/eventlens"><img src="./assets/projects/eventlens.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/eventlens">EventLens</a></b><br><sub>Go · Windows</sub><br clear="left"><br>
+從一次 Windows 登入追查到原始主機、時間和事件紀錄。 <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">證據畫面 →</a>
+</td>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/mini-edr"><img src="./assets/projects/edr.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b><br><sub>Go · eBPF</sub><br clear="left"><br>
+收到 Linux 容器告警後，沿著程序樹找到最初啟動它的服務。 <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">事件範例 →</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="868" valign="top">
+<a href="https://github.com/and910805/incident-response-lab-notes"><img src="./assets/projects/incident.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/incident-response-lab-notes">事件應變演練筆記</a></b><br><sub>AWS · CloudTrail</sub><br clear="left"><br>
+下載站突然出現一連串 HTTP 500。在這場演練中，我用 CloudTrail 和部署紀錄追查到遭覆寫的 S3 物件。 <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">閱讀筆記 →</a>
+</td>
+</tr>
+</table>
+
+### 桌面工具
+
+<table>
+<tr>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/QuotaDock"><img src="./assets/projects/quota.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b><br><sub>Windows</sub><br clear="left"><br>
+在桌面查看 Codex 和 Claude Code 還剩多少額度、何時重置。
+</td>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/SnipTag"><img src="./assets/projects/snip.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b><br><sub>Windows</sub><br clear="left"><br>
+替整組截圖取一次檔名，後續截圖就會自動編號儲存。
+</td>
+</tr>
+</table>
+
 ## 開源貢獻
 
-> **一筆損壞的紀錄，讓後面 114 筆事件消失了。** 同一份 Windows 事件紀錄檔，原本只讀得出 335 筆。[我修改了 Hayabusa EVTX](https://github.com/Yamato-Security/hayabusa-evtx/pull/106)，讓解析器在回報錯誤後繼續往下讀，最後讀出 **449 筆**。
+我在讀一份 Windows 事件紀錄檔時，發現解析器只讀出 335 筆就停了。原來它遇到一筆損壞的紀錄，連後面的事件也一起略過。[我修改了 Hayabusa EVTX](https://github.com/Yamato-Security/hayabusa-evtx/pull/106)，讓它回報錯誤後繼續讀。同一份檔案最後讀出 **449 筆，多找回 114 筆**。
 
 ### 數位鑑識與資安　<sup>20 筆 PR</sup>
 
@@ -139,55 +206,16 @@
 
 <sub>公開合併紀錄整理至 2026 年 12 月 27 日 · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">查看 GitHub 最新合併紀錄 →</a></sub>
 
-## 我的作品
-
-我是 Eric，在台灣做產品資安與 CVE 協調。我寫工具協助調查 Windows 事件、追蹤 Linux 容器行為，也讓維運團隊能核對修補成效。
-
-### CVE 研究與修補
-
-<table>
-<tr>
-<td colspan="2" valign="top" width="868"><b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE 漏洞復現實驗室</a></b>　<code>cve-repro-2026</code><br><br><b>收錄 70 個公開 CVE 案例。</b> 同樣的問題不再出現，是修補生效，還是設定改變了？我把版本差異和設定差異分開記錄，標出哪些結論需要回到實際部署環境確認。</td>
-</tr>
-<tr>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b><br><sub>Python · Streamlit</sub><br><br>比對每日掃描結果、排出修補順序，再用下次掃描驗證成效。<br><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">比較修補方案 →</a></td>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/vulnerability-patching">弱點修補紀錄</a></b><br><sub>Markdown · 修補追蹤</sub><br><br>從負責人與期限追蹤到驗收證據，分開記錄修補日與確認結案日。<br><a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">每日紀錄 →</a></td>
-</tr>
-</table>
-
-### 威脅偵測與事件應變
-
-<table>
-<tr>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/eventlens">EventLens</a></b><br><sub>Go · Windows</sub><br><br>從 Windows 登入事件回查主機、時間戳記和原始紀錄編號。<br><a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">查看證據畫面 →</a></td>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b><br><sub>Go · eBPF</sub><br><br>沿著程序樹，從 Linux 容器告警追查啟動程序的服務。<br><a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">事件範例 →</a></td>
-</tr>
-<tr>
-<td valign="top" colspan="2" width="868"><b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b><br><sub>AWS · CloudTrail</sub><br><br>在演練中從下載站的 HTTP 500 錯誤，一步步查到遭覆寫的 S3 物件。<br><a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">閱讀演練筆記 →</a></td>
-</tr>
-</table>
-
-### 桌面工具
-
-<table>
-<tr>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b><br><sub>Windows</sub><br><br>在 Windows 桌面查看 Codex 和 Claude Code 的剩餘額度與重置時間。</td>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b><br><sub>Screenshots</sub><br><br>替整組截圖取一次檔名，後續截圖就會自動編號儲存。</td>
-</tr>
-</table>
-
 ## 技術寫作與經歷
-
-[下載站怎麼突然回傳一整排 HTTP 500？](https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md) 我用部署紀錄與 CloudTrail 重建事件時間軸，釐清哪些檔案被覆寫，以及判斷資料是否外流還缺哪些證據。
-
-[2025 iThome 鐵人賽系列文章](https://ithelp.ithome.com.tw/users/20171891/ironman/8352) · [個人網站](https://kuanlin.online/) · [聯絡我](mailto:goole910805@gmail.com)
-
-<details>
-<summary><b>CEH Master 證書、2026 年 3 月排行榜與經歷</b></summary>
 
 我做過企業資安維運、端點偵測與 ISO 27001 導入，也曾在大學資安社團授課。
 
-**CEH Master** · [EC-Council 2026 年 3 月全球排行榜第 2 名](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png)
+[2025 iThome 鐵人賽系列文章](https://ithelp.ithome.com.tw/users/20171891/ironman/8352) · [雲端事件應變演練](https://github.com/and910805/incident-response-lab-notes)
+
+<details>
+<summary><b>CEH Master 證書與官方月榜</b></summary>
+
+EC-Council 的 [2026 年 3 月 CEH Master 全球排行榜](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png) 上，我的署名是 **Kuan Lin Chuang**。
 
 <img src="./ECC-CEHMaster-Certificate.png" width="680" alt="EC-Council CEH Master 證書">
 

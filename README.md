@@ -1,15 +1,13 @@
 <img src="./assets/taipei-nights.gif?v=2" width="100%" alt="Eric Chuang (莊冠霖) · Product Security Engineer · Taipei 101 at night">
 
+<h3 align="center">CEH Master　<a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png">#2 worldwide</a>　March 2026</h3>
+
 <p align="center">
-<a href="https://kuanlin.online/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-086876?style=for-the-badge"></a> <a href="mailto:goole910805@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-253761?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a> <a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352"><img alt="iThome Ironman" src="https://img.shields.io/badge/iThome%20Ironman-503991?style=for-the-badge"></a> <a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png"><img alt="CEH Master" src="https://img.shields.io/badge/CEH%20Master-A82D62?style=for-the-badge"></a>
+<a href="https://kuanlin.online/">Portfolio</a>　·　<a href="#projects-i-build">Projects</a>　·　<a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352">iThome</a>　·　<a href="mailto:goole910805@gmail.com">Email</a>　·　<a href="./README.zh-TW.md">繁體中文</a>
 </p>
 
 <p align="center">
-<b>English</b>　·　<a href="./README.zh-TW.md">繁體中文</a>　·　<a href="#projects-i-build">CVE &amp; projects ↓</a>
-</p>
-
-<p align="center">
-Maintainers of <b>25 public projects</b> have merged <b><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">35 of my pull requests</a></b>.
+<b><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">35 merged PRs</a></b> across <b>25 public projects</b>　<a href="#open-source-contributions">View contributions ↓</a>
 </p>
 
 <p align="center">
@@ -18,9 +16,78 @@ Maintainers of <b>25 public projects</b> have merged <b><a href="https://github.
 <a href="https://github.com/kahlan/kahlan"><img src="https://avatars.githubusercontent.com/u/22293566?v=4&amp;s=120" width="52" alt="kahlan" title="Kahlan"></a> &nbsp; <a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://avatars.githubusercontent.com/u/130118553?v=4&amp;s=120" width="52" alt="chflame163" title="ComfyUI LayerStyle Advance"></a> &nbsp; <a href="https://github.com/merenlab/anvio"><img src="https://avatars.githubusercontent.com/u/22106511?v=4&amp;s=120" width="52" alt="merenlab" title="anvi’o"></a> &nbsp; <a href="https://github.com/roundcube/roundcubemail"><img src="https://avatars.githubusercontent.com/u/1432918?v=4&amp;s=120" width="52" alt="roundcube" title="Roundcube"></a> &nbsp; <a href="https://github.com/rebeccapanel/Rebecca"><img src="https://avatars.githubusercontent.com/u/240171549?v=4&amp;s=120" width="52" alt="rebeccapanel" title="Rebecca"></a> &nbsp; <a href="https://github.com/ayuayue/PiDeck"><img src="https://avatars.githubusercontent.com/u/44837611?v=4&amp;s=120" width="52" alt="ayuayue" title="PiDeck"></a> &nbsp; <a href="https://github.com/snoww/loa-logs"><img src="https://avatars.githubusercontent.com/u/33789437?v=4&amp;s=120" width="52" alt="snoww" title="loa-logs"></a> &nbsp; <a href="https://github.com/Nomadcxx/sysc-greet"><img src="https://avatars.githubusercontent.com/u/143774106?v=4&amp;s=120" width="52" alt="Nomadcxx" title="sysc-greet"></a> &nbsp; <a href="https://github.com/luskaner/ageServer"><img src="https://avatars.githubusercontent.com/u/1903842?v=4&amp;s=120" width="52" alt="luskaner" title="ageServer"></a> &nbsp; <a href="https://github.com/magnussolution/magnusbilling"><img src="https://avatars.githubusercontent.com/u/17835020?v=4&amp;s=120" width="52" alt="magnussolution" title="MagnusBilling"></a>
 </p>
 
+## Projects I build
+
+I work on product security and CVE coordination in Taiwan. My case notes show which versions I compared and how I checked the result.
+
+### CVE research and remediation
+
+<table>
+<tr>
+<td colspan="2" width="868" valign="top">
+<a href="https://github.com/and910805/cve-repro-2026"><img src="./assets/projects/cve.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE Research Lab</a></b><br><sub>70 cases · Docker</sub><br clear="left"><br>
+I documented 70 public CVEs, separating changes I could trace to a patch from those that depended on configuration.
+</td>
+</tr>
+<tr>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img src="./assets/projects/nessus.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b><br><sub>Python · Streamlit</sub><br clear="left"><br>
+Compare two scans to see which findings disappeared, which returned and which need a second look. <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">Dashboard →</a>
+</td>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/vulnerability-patching"><img src="./assets/projects/patches.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/vulnerability-patching">Patching Log</a></b><br><sub>Markdown</sub><br clear="left"><br>
+Each entry records who owns a fix, when it was applied and what evidence closed the ticket. <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">Log entries →</a>
+</td>
+</tr>
+</table>
+
+### Detection and incident response
+
+<table>
+<tr>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/eventlens"><img src="./assets/projects/eventlens.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/eventlens">EventLens</a></b><br><sub>Go · Windows</sub><br clear="left"><br>
+Trace a Windows sign-in back to the original host, timestamps and event records. <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">Evidence view →</a>
+</td>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/mini-edr"><img src="./assets/projects/edr.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b><br><sub>Go · eBPF</sub><br clear="left"><br>
+Follow the process tree from a Linux container alert to the service that started it. <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">Sample event →</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" width="868" valign="top">
+<a href="https://github.com/and910805/incident-response-lab-notes"><img src="./assets/projects/incident.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b><br><sub>AWS · CloudTrail</sub><br clear="left"><br>
+A download site starts returning HTTP 500. In this exercise I used CloudTrail and deployment logs to trace the outage to an overwritten S3 object. <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">Case notes in Chinese →</a>
+</td>
+</tr>
+</table>
+
+### Desktop tools
+
+<table>
+<tr>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/QuotaDock"><img src="./assets/projects/quota.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b><br><sub>Windows</sub><br clear="left"><br>
+See how much Codex and Claude Code quota is left and when it resets.
+</td>
+<td width="434" valign="top">
+<a href="https://github.com/and910805/SnipTag"><img src="./assets/projects/snip.svg" width="42" height="42" align="left" alt=""></a>
+<b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b><br><sub>Windows</sub><br clear="left"><br>
+Name a screenshot series once. SnipTag numbers each capture as you go.
+</td>
+</tr>
+</table>
+
 ## Open source contributions
 
-> **One damaged record hid 114 more events.** In a Windows log sample, the parser stopped after 335 records. My [Hayabusa EVTX fix](https://github.com/Yamato-Security/hayabusa-evtx/pull/106) recovered **449 records** from the same file and still reported the error.
+A Windows event log I was working with seemed to end after 335 records. The parser had stopped at a damaged entry. After [my change to Hayabusa EVTX](https://github.com/Yamato-Security/hayabusa-evtx/pull/106), it reported the error and kept reading. The same file yielded **449 records, 114 more than before**.
 
 ### Digital forensics and security　<sup>20 PRs</sup>
 
@@ -139,55 +206,16 @@ Maintainers of <b>25 public projects</b> have merged <b><a href="https://github.
 
 <sub>Public merges through December 27, 2026 · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">Latest merges on GitHub →</a></sub>
 
-## Projects I build
-
-I work on product security and CVE coordination in Taiwan. I build tools to help analysts trace an alert to its source and check whether a fix worked.
-
-### CVE Research and Remediation
-
-<table>
-<tr>
-<td colspan="2" valign="top" width="868"><b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE Research Lab</a></b>　<code>cve-repro-2026</code><br><br><b>70 public CVE case studies.</b> Did a patch change the result, or did a configuration change make the difference? I compare the evidence for each case and flag conclusions that depend on deployment settings.</td>
-</tr>
-<tr>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b><br><sub>Python · Streamlit</sub><br><br>Compare daily scans, prioritize fixes and verify the results in the next scan.<br><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">Compare fixes →</a></td>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/vulnerability-patching">Vulnerability Patching Log</a></b><br><sub>Markdown · Remediation tracking</sub><br><br>Track each fix from assignment and due date to the evidence used to close it.<br><a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">Daily records →</a></td>
-</tr>
-</table>
-
-### Detection and Incident Response
-
-<table>
-<tr>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/eventlens">EventLens</a></b><br><sub>Go · Windows</sub><br><br>Trace a Windows sign-in back to the host, timestamps and record IDs in the original log.<br><a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">Evidence view →</a></td>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b><br><sub>Go · eBPF</sub><br><br>Follow a Linux container alert up the process tree to the service that started it.<br><a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">Sample event →</a></td>
-</tr>
-<tr>
-<td valign="top" colspan="2" width="868"><b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b><br><sub>AWS · CloudTrail</sub><br><br>Trace a simulated download outage from HTTP 500 errors to an overwritten S3 object.<br><a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">Case notes in Chinese →</a></td>
-</tr>
-</table>
-
-### Desktop Tools
-
-<table>
-<tr>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b><br><sub>Windows</sub><br><br>Check Codex and Claude Code quotas and reset times from the desktop.</td>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b><br><sub>Screenshots</sub><br><br>Name a series once. Each screenshot gets the next number automatically.</td>
-</tr>
-</table>
-
 ## Writing and background
-
-[Why did a download site start returning HTTP 500?](https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md) In this exercise, I used deployment logs and CloudTrail to find out which files had changed and what evidence was still missing. Written in Traditional Chinese.
-
-[2025 iThome Ironman series](https://ithelp.ithome.com.tw/users/20171891/ironman/8352) · [Portfolio](https://kuanlin.online/) · [Email](mailto:goole910805@gmail.com)
-
-<details>
-<summary><b>CEH Master · March 2026 leaderboard and background</b></summary>
 
 I’ve worked in enterprise security operations, endpoint detection and ISO 27001 implementation. I also taught cybersecurity in a university club.
 
-**CEH Master** · [Ranked second on EC-Council’s March 2026 leaderboard](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png)
+[2025 iThome Ironman series](https://ithelp.ithome.com.tw/users/20171891/ironman/8352) · [Cloud incident response exercises](https://github.com/and910805/incident-response-lab-notes)
+
+<details>
+<summary><b>CEH Master certificate and leaderboard</b></summary>
+
+EC-Council lists me as **Kuan Lin Chuang** on the [March 2026 CEH Master leaderboard](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png).
 
 <img src="./ECC-CEHMaster-Certificate.png" width="680" alt="EC-Council CEH Master certificate">
 
