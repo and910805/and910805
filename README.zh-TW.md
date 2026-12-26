@@ -8,10 +8,6 @@
 <a href="./README.md">English</a>　·　<b>繁體中文</b>
 </p>
 
-我是 Eric，在台灣做產品資安與 CVE 協調。我寫工具協助調查 Windows 事件、追蹤 Linux 容器行為，也讓維運團隊能核對修補成效。
-
-## 開源貢獻
-
 <p align="center">
 我提交的 <b><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">35 筆 PR</a></b> 已獲 <b>25 個外部公開專案</b> 合併
 </p>
@@ -22,50 +18,52 @@
 <a href="https://github.com/kahlan/kahlan"><img src="https://avatars.githubusercontent.com/u/22293566?v=4&amp;s=120" width="52" alt="kahlan" title="Kahlan"></a> &nbsp; <a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://avatars.githubusercontent.com/u/130118553?v=4&amp;s=120" width="52" alt="chflame163" title="ComfyUI LayerStyle Advance"></a> &nbsp; <a href="https://github.com/merenlab/anvio"><img src="https://avatars.githubusercontent.com/u/22106511?v=4&amp;s=120" width="52" alt="merenlab" title="anvi’o"></a> &nbsp; <a href="https://github.com/roundcube/roundcubemail"><img src="https://avatars.githubusercontent.com/u/1432918?v=4&amp;s=120" width="52" alt="roundcube" title="Roundcube"></a> &nbsp; <a href="https://github.com/rebeccapanel/Rebecca"><img src="https://avatars.githubusercontent.com/u/240171549?v=4&amp;s=120" width="52" alt="rebeccapanel" title="Rebecca"></a> &nbsp; <a href="https://github.com/ayuayue/PiDeck"><img src="https://avatars.githubusercontent.com/u/44837611?v=4&amp;s=120" width="52" alt="ayuayue" title="PiDeck"></a> &nbsp; <a href="https://github.com/snoww/loa-logs"><img src="https://avatars.githubusercontent.com/u/33789437?v=4&amp;s=120" width="52" alt="snoww" title="loa-logs"></a> &nbsp; <a href="https://github.com/Nomadcxx/sysc-greet"><img src="https://avatars.githubusercontent.com/u/143774106?v=4&amp;s=120" width="52" alt="Nomadcxx" title="sysc-greet"></a> &nbsp; <a href="https://github.com/luskaner/ageServer"><img src="https://avatars.githubusercontent.com/u/1903842?v=4&amp;s=120" width="52" alt="luskaner" title="ageServer"></a> &nbsp; <a href="https://github.com/magnussolution/magnusbilling"><img src="https://avatars.githubusercontent.com/u/17835020?v=4&amp;s=120" width="52" alt="magnussolution" title="MagnusBilling"></a>
 </p>
 
+## 開源貢獻
+
 > **一筆損壞的紀錄，讓後面 114 筆事件消失了。** 同一份 Windows 事件紀錄檔，原本只讀得出 335 筆。[我修改了 Hayabusa EVTX](https://github.com/Yamato-Security/hayabusa-evtx/pull/106)，讓解析器在回報錯誤後繼續往下讀，最後讀出 **449 筆**。
 
 ### 數位鑑識與資安　<sup>20 筆 PR</sup>
 
 <table>
 <tr>
-<td align="center" width="68"><a href="https://github.com/Yamato-Security/hayabusa-evtx"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a></td>
-<td width="800"><b><a href="https://github.com/Yamato-Security/hayabusa-evtx">Hayabusa EVTX</a></b>　<a href="https://github.com/Yamato-Security/hayabusa-evtx/pull/106">#106</a><br>遇到損壞的紀錄仍會回報錯誤，並繼續讀取同一區塊的後續事件。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/Yamato-Security/hayabusa-evtx"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a></td>
+<td><b><a href="https://github.com/Yamato-Security/hayabusa-evtx">Hayabusa EVTX</a></b>　<a href="https://github.com/Yamato-Security/hayabusa-evtx/pull/106">#106</a><br>遇到損壞的紀錄仍會回報錯誤，並繼續讀取同一區塊的後續事件。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/Yamato-Security/hayabusa"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a></td>
-<td width="800"><b><a href="https://github.com/Yamato-Security/hayabusa">Hayabusa</a></b>　<a href="https://github.com/Yamato-Security/hayabusa/pull/2014">#2014</a><br>標記紀錄標頭與事件時間相差至少一秒的 Windows 事件。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/Yamato-Security/hayabusa"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a></td>
+<td><b><a href="https://github.com/Yamato-Security/hayabusa">Hayabusa</a></b>　<a href="https://github.com/Yamato-Security/hayabusa/pull/2014">#2014</a><br>標記紀錄標頭與事件時間相差至少一秒的 Windows 事件。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/Yamato-Security/suzaku"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a></td>
-<td width="800"><b><a href="https://github.com/Yamato-Security/suzaku">Suzaku</a></b>　<a href="https://github.com/Yamato-Security/suzaku/pull/210">#210</a> · <a href="https://github.com/Yamato-Security/suzaku/pull/211">#211</a><br>修正無效參數的結束狀態，並補上 CloudTrail 報表的 GeoIP 測試。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/Yamato-Security/suzaku"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a></td>
+<td><b><a href="https://github.com/Yamato-Security/suzaku">Suzaku</a></b>　<a href="https://github.com/Yamato-Security/suzaku/pull/210">#210</a> · <a href="https://github.com/Yamato-Security/suzaku/pull/211">#211</a><br>修正無效參數的結束狀態，並補上 CloudTrail 報表的 GeoIP 測試。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/Yamato-Security/sigma-to-hayabusa-converter"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a></td>
-<td width="800"><b><a href="https://github.com/Yamato-Security/sigma-to-hayabusa-converter">Sigma to Hayabusa</a></b>　<a href="https://github.com/Yamato-Security/sigma-to-hayabusa-converter/pull/62">#62</a><br>轉換程序建立規則時，同步更新規則引用的欄位名稱。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/Yamato-Security/sigma-to-hayabusa-converter"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a></td>
+<td><b><a href="https://github.com/Yamato-Security/sigma-to-hayabusa-converter">Sigma to Hayabusa</a></b>　<a href="https://github.com/Yamato-Security/sigma-to-hayabusa-converter/pull/62">#62</a><br>轉換程序建立規則時，同步更新規則引用的欄位名稱。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/abrignoni/iLEAPP"><img src="https://avatars.githubusercontent.com/u/28718987?v=4&amp;s=120" width="40" alt="abrignoni" title="iLEAPP · ALEAPP"></a></td>
-<td width="800"><b><a href="https://github.com/abrignoni/iLEAPP">iLEAPP</a></b>　<a href="https://github.com/abrignoni/iLEAPP/pull/3538">#3538</a><br>修正 iOS 鑑識工具遇到異常的 protobuf 欄位長度時，會卡在同一筆資料的問題。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/abrignoni/iLEAPP"><img src="https://avatars.githubusercontent.com/u/28718987?v=4&amp;s=120" width="40" alt="abrignoni" title="iLEAPP · ALEAPP"></a></td>
+<td><b><a href="https://github.com/abrignoni/iLEAPP">iLEAPP</a></b>　<a href="https://github.com/abrignoni/iLEAPP/pull/3538">#3538</a><br>修正 iOS 鑑識工具遇到異常的 protobuf 欄位長度時，會卡在同一筆資料的問題。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/abrignoni/ALEAPP"><img src="https://avatars.githubusercontent.com/u/28718987?v=4&amp;s=120" width="40" alt="abrignoni" title="iLEAPP · ALEAPP"></a></td>
-<td width="800"><b><a href="https://github.com/abrignoni/ALEAPP">ALEAPP</a></b>　<a href="https://github.com/abrignoni/ALEAPP/pull/2686">#2686</a><br>修正 Android 鑑識工具重複解析同一個異常 protobuf 欄位的問題。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/abrignoni/ALEAPP"><img src="https://avatars.githubusercontent.com/u/28718987?v=4&amp;s=120" width="40" alt="abrignoni" title="iLEAPP · ALEAPP"></a></td>
+<td><b><a href="https://github.com/abrignoni/ALEAPP">ALEAPP</a></b>　<a href="https://github.com/abrignoni/ALEAPP/pull/2686">#2686</a><br>修正 Android 鑑識工具重複解析同一個異常 protobuf 欄位的問題。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/OpenCTI-Platform/connectors"><img src="https://avatars.githubusercontent.com/u/51881218?v=4&amp;s=120" width="40" alt="OpenCTI-Platform" title="OpenCTI Connectors"></a></td>
-<td width="800"><b><a href="https://github.com/OpenCTI-Platform/connectors">OpenCTI Connectors</a></b>　<a href="https://github.com/OpenCTI-Platform/connectors/pull/9199">#9199</a><br>修正啟用可觀測物件後，MWDB 匯入時遺漏指揮控制網址的問題。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/OpenCTI-Platform/connectors"><img src="https://avatars.githubusercontent.com/u/51881218?v=4&amp;s=120" width="40" alt="OpenCTI-Platform" title="OpenCTI Connectors"></a></td>
+<td><b><a href="https://github.com/OpenCTI-Platform/connectors">OpenCTI Connectors</a></b>　<a href="https://github.com/OpenCTI-Platform/connectors/pull/9199">#9199</a><br>修正啟用可觀測物件後，MWDB 匯入時遺漏指揮控制網址的問題。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/open-policy-agent/regal"><img src="https://avatars.githubusercontent.com/u/16468693?v=4&amp;s=120" width="40" alt="open-policy-agent" title="Regal"></a></td>
-<td width="800"><b><a href="https://github.com/open-policy-agent/regal">Regal</a></b>　<a href="https://github.com/open-policy-agent/regal/pull/2264">#2264</a><br>讓容器映像和正式發行的執行檔使用一致的建置標籤。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/open-policy-agent/regal"><img src="https://avatars.githubusercontent.com/u/16468693?v=4&amp;s=120" width="40" alt="open-policy-agent" title="Regal"></a></td>
+<td><b><a href="https://github.com/open-policy-agent/regal">Regal</a></b>　<a href="https://github.com/open-policy-agent/regal/pull/2264">#2264</a><br>讓容器映像和正式發行的執行檔使用一致的建置標籤。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/CERT-Polska/Artemis"><img src="https://avatars.githubusercontent.com/u/1210616?v=4&amp;s=120" width="40" alt="CERT-Polska" title="CERT Polska · Artemis"></a></td>
-<td width="800"><b><a href="https://github.com/CERT-Polska/Artemis">CERT Polska · Artemis</a></b>　<a href="https://github.com/CERT-Polska/Artemis/pull/3798">#3798</a><br>刪除分析時一併清理殘留的工作紀錄。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/CERT-Polska/Artemis"><img src="https://avatars.githubusercontent.com/u/1210616?v=4&amp;s=120" width="40" alt="CERT-Polska" title="CERT Polska · Artemis"></a></td>
+<td><b><a href="https://github.com/CERT-Polska/Artemis">CERT Polska · Artemis</a></b>　<a href="https://github.com/CERT-Polska/Artemis/pull/3798">#3798</a><br>刪除分析時一併清理殘留的工作紀錄。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="https://avatars.githubusercontent.com/u/68380968?v=4&amp;s=120" width="40" alt="GamehunterKaan" title="AutoPWN Suite"></a></td>
-<td width="800"><b><a href="https://github.com/GamehunterKaan/AutoPWN-Suite">AutoPWN Suite</a></b>　<a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/219">#219</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/222">#222</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/227">#227</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/228">#228</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/229">#229</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/230">#230</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/231">#231</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/232">#232</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/233">#233</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/234">#234</a><br>修正報表、設定儲存、輸入驗證與錯誤處理。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="https://avatars.githubusercontent.com/u/68380968?v=4&amp;s=120" width="40" alt="GamehunterKaan" title="AutoPWN Suite"></a></td>
+<td><b><a href="https://github.com/GamehunterKaan/AutoPWN-Suite">AutoPWN Suite</a></b>　<a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/219">#219</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/222">#222</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/227">#227</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/228">#228</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/229">#229</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/230">#230</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/231">#231</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/232">#232</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/233">#233</a> · <a href="https://github.com/GamehunterKaan/AutoPWN-Suite/pull/234">#234</a><br>修正報表、設定儲存、輸入驗證與錯誤處理。</td>
 </tr>
 </table>
 
@@ -73,36 +71,36 @@
 
 <table>
 <tr>
-<td align="center" width="68"><a href="https://github.com/traceopt-ai/traceml"><img src="https://avatars.githubusercontent.com/u/226997947?v=4&amp;s=120" width="40" alt="traceopt-ai" title="traceml"></a></td>
-<td width="800"><b><a href="https://github.com/traceopt-ai/traceml">traceml</a></b>　<a href="https://github.com/traceopt-ai/traceml/pull/762">#762</a><br>讓最佳化器副本只更新自己的參數，並恢復 PyTorch 學習率排程器的相容性。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/traceopt-ai/traceml"><img src="https://avatars.githubusercontent.com/u/226997947?v=4&amp;s=120" width="40" alt="traceopt-ai" title="traceml"></a></td>
+<td><b><a href="https://github.com/traceopt-ai/traceml">traceml</a></b>　<a href="https://github.com/traceopt-ai/traceml/pull/762">#762</a><br>讓最佳化器副本只更新自己的參數，並恢復 PyTorch 學習率排程器的相容性。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/SAOS-3624/dsh-video-storyboard"><img src="https://avatars.githubusercontent.com/u/348517238?v=4&amp;s=120" width="40" alt="SAOS-3624" title="dsh-video-storyboard"></a></td>
-<td width="800"><b><a href="https://github.com/SAOS-3624/dsh-video-storyboard">dsh-video-storyboard</a></b>　<a href="https://github.com/SAOS-3624/dsh-video-storyboard/pull/113">#113</a><br>讓語音辨識服務等到最後一個轉錄工作完成才關閉，避免中斷其他工作。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/SAOS-3624/dsh-video-storyboard"><img src="https://avatars.githubusercontent.com/u/348517238?v=4&amp;s=120" width="40" alt="SAOS-3624" title="dsh-video-storyboard"></a></td>
+<td><b><a href="https://github.com/SAOS-3624/dsh-video-storyboard">dsh-video-storyboard</a></b>　<a href="https://github.com/SAOS-3624/dsh-video-storyboard/pull/113">#113</a><br>讓語音辨識服務等到最後一個轉錄工作完成才關閉，避免中斷其他工作。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/bruin-data/ingestr"><img src="https://avatars.githubusercontent.com/u/136024239?v=4&amp;s=120" width="40" alt="bruin-data" title="ingestr"></a></td>
-<td width="800"><b><a href="https://github.com/bruin-data/ingestr">ingestr</a></b>　<a href="https://github.com/bruin-data/ingestr/pull/1597">#1597</a><br>修正匯入 PostgreSQL 數值陣列時，1.23 會悄悄變成 1 的問題。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/bruin-data/ingestr"><img src="https://avatars.githubusercontent.com/u/136024239?v=4&amp;s=120" width="40" alt="bruin-data" title="ingestr"></a></td>
+<td><b><a href="https://github.com/bruin-data/ingestr">ingestr</a></b>　<a href="https://github.com/bruin-data/ingestr/pull/1597">#1597</a><br>修正匯入 PostgreSQL 數值陣列時，1.23 會悄悄變成 1 的問題。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/ixmilia/dxf-rs"><img src="https://avatars.githubusercontent.com/u/11447231?v=4&amp;s=120" width="40" alt="ixmilia" title="dxf-rs"></a></td>
-<td width="800"><b><a href="https://github.com/ixmilia/dxf-rs">dxf-rs</a></b>　<a href="https://github.com/ixmilia/dxf-rs/pull/115">#115</a><br>寫入 DXF 圖檔時略過會引發驗證錯誤的預設透明度值。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/ixmilia/dxf-rs"><img src="https://avatars.githubusercontent.com/u/11447231?v=4&amp;s=120" width="40" alt="ixmilia" title="dxf-rs"></a></td>
+<td><b><a href="https://github.com/ixmilia/dxf-rs">dxf-rs</a></b>　<a href="https://github.com/ixmilia/dxf-rs/pull/115">#115</a><br>寫入 DXF 圖檔時略過會引發驗證錯誤的預設透明度值。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/amqp-node/amqplib"><img src="https://avatars.githubusercontent.com/u/79077848?v=4&amp;s=120" width="40" alt="amqp-node" title="amqplib"></a></td>
-<td width="800"><b><a href="https://github.com/amqp-node/amqplib">amqplib</a></b>　<a href="https://github.com/amqp-node/amqplib/pull/882">#882</a><br>以 UTF-8 正確解讀連線網址中的非 ASCII 字元。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/amqp-node/amqplib"><img src="https://avatars.githubusercontent.com/u/79077848?v=4&amp;s=120" width="40" alt="amqp-node" title="amqplib"></a></td>
+<td><b><a href="https://github.com/amqp-node/amqplib">amqplib</a></b>　<a href="https://github.com/amqp-node/amqplib/pull/882">#882</a><br>以 UTF-8 正確解讀連線網址中的非 ASCII 字元。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/kahlan/kahlan"><img src="https://avatars.githubusercontent.com/u/22293566?v=4&amp;s=120" width="40" alt="kahlan" title="Kahlan"></a></td>
-<td width="800"><b><a href="https://github.com/kahlan/kahlan">Kahlan</a></b>　<a href="https://github.com/kahlan/kahlan/pull/458">#458</a><br>修正使用 Windows 換行格式時，註解後方的 PHP 程式碼改寫錯誤。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/kahlan/kahlan"><img src="https://avatars.githubusercontent.com/u/22293566?v=4&amp;s=120" width="40" alt="kahlan" title="Kahlan"></a></td>
+<td><b><a href="https://github.com/kahlan/kahlan">Kahlan</a></b>　<a href="https://github.com/kahlan/kahlan/pull/458">#458</a><br>修正使用 Windows 換行格式時，註解後方的 PHP 程式碼改寫錯誤。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://avatars.githubusercontent.com/u/130118553?v=4&amp;s=120" width="40" alt="chflame163" title="ComfyUI LayerStyle Advance"></a></td>
-<td width="800"><b><a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance">ComfyUI LayerStyle Advance</a></b>　<a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance/pull/155">#155</a><br>讓輸入資料的精度與半精度 BiRefNet Ultra V2 模型一致。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://avatars.githubusercontent.com/u/130118553?v=4&amp;s=120" width="40" alt="chflame163" title="ComfyUI LayerStyle Advance"></a></td>
+<td><b><a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance">ComfyUI LayerStyle Advance</a></b>　<a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance/pull/155">#155</a><br>讓輸入資料的精度與半精度 BiRefNet Ultra V2 模型一致。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/merenlab/anvio"><img src="https://avatars.githubusercontent.com/u/22106511?v=4&amp;s=120" width="40" alt="merenlab" title="anvi’o"></a></td>
-<td width="800"><b><a href="https://github.com/merenlab/anvio">anvi’o</a></b>　<a href="https://github.com/merenlab/anvio/pull/2955">#2955</a><br>恢復互動介面的提示說明開關。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/merenlab/anvio"><img src="https://avatars.githubusercontent.com/u/22106511?v=4&amp;s=120" width="40" alt="merenlab" title="anvi’o"></a></td>
+<td><b><a href="https://github.com/merenlab/anvio">anvi’o</a></b>　<a href="https://github.com/merenlab/anvio/pull/2955">#2955</a><br>恢復互動介面的提示說明開關。</td>
 </tr>
 </table>
 
@@ -110,38 +108,40 @@
 
 <table>
 <tr>
-<td align="center" width="68"><a href="https://github.com/roundcube/roundcubemail"><img src="https://avatars.githubusercontent.com/u/1432918?v=4&amp;s=120" width="40" alt="roundcube" title="Roundcube"></a></td>
-<td width="800"><b><a href="https://github.com/roundcube/roundcubemail">Roundcube</a></b>　<a href="https://github.com/roundcube/roundcubemail/pull/10553">#10553</a><br>遇到格式錯誤的 IMAP 長度欄位時停止解析，避免後續讀取錯位。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/roundcube/roundcubemail"><img src="https://avatars.githubusercontent.com/u/1432918?v=4&amp;s=120" width="40" alt="roundcube" title="Roundcube"></a></td>
+<td><b><a href="https://github.com/roundcube/roundcubemail">Roundcube</a></b>　<a href="https://github.com/roundcube/roundcubemail/pull/10553">#10553</a><br>遇到格式錯誤的 IMAP 長度欄位時停止解析，避免後續讀取錯位。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/rebeccapanel/Rebecca"><img src="https://avatars.githubusercontent.com/u/240171549?v=4&amp;s=120" width="40" alt="rebeccapanel" title="Rebecca"></a></td>
-<td width="800"><b><a href="https://github.com/rebeccapanel/Rebecca">Rebecca</a></b>　<a href="https://github.com/rebeccapanel/Rebecca/pull/257">#257</a><br>統一用 UTC 儲存暫停期限，讓各資料庫對無效日期的處理一致。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/rebeccapanel/Rebecca"><img src="https://avatars.githubusercontent.com/u/240171549?v=4&amp;s=120" width="40" alt="rebeccapanel" title="Rebecca"></a></td>
+<td><b><a href="https://github.com/rebeccapanel/Rebecca">Rebecca</a></b>　<a href="https://github.com/rebeccapanel/Rebecca/pull/257">#257</a><br>統一用 UTC 儲存暫停期限，讓各資料庫對無效日期的處理一致。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/ayuayue/PiDeck"><img src="https://avatars.githubusercontent.com/u/44837611?v=4&amp;s=120" width="40" alt="ayuayue" title="PiDeck"></a></td>
-<td width="800"><b><a href="https://github.com/ayuayue/PiDeck">PiDeck</a></b>　<a href="https://github.com/ayuayue/PiDeck/pull/795">#795</a><br>修正原生 Wayland 環境下，視窗還原後尺寸變小的問題。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/ayuayue/PiDeck"><img src="https://avatars.githubusercontent.com/u/44837611?v=4&amp;s=120" width="40" alt="ayuayue" title="PiDeck"></a></td>
+<td><b><a href="https://github.com/ayuayue/PiDeck">PiDeck</a></b>　<a href="https://github.com/ayuayue/PiDeck/pull/795">#795</a><br>修正原生 Wayland 環境下，視窗還原後尺寸變小的問題。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/snoww/loa-logs"><img src="https://avatars.githubusercontent.com/u/33789437?v=4&amp;s=120" width="40" alt="snoww" title="loa-logs"></a></td>
-<td width="800"><b><a href="https://github.com/snoww/loa-logs">loa-logs</a></b>　<a href="https://github.com/snoww/loa-logs/pull/217">#217</a><br>當最新版缺少必要元件時，讓 Linux 安裝與更新流程仍可完成。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/snoww/loa-logs"><img src="https://avatars.githubusercontent.com/u/33789437?v=4&amp;s=120" width="40" alt="snoww" title="loa-logs"></a></td>
+<td><b><a href="https://github.com/snoww/loa-logs">loa-logs</a></b>　<a href="https://github.com/snoww/loa-logs/pull/217">#217</a><br>當最新版缺少必要元件時，讓 Linux 安裝與更新流程仍可完成。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/Nomadcxx/sysc-greet"><img src="https://avatars.githubusercontent.com/u/143774106?v=4&amp;s=120" width="40" alt="Nomadcxx" title="sysc-greet"></a></td>
-<td width="800"><b><a href="https://github.com/Nomadcxx/sysc-greet">sysc-greet</a></b>　<a href="https://github.com/Nomadcxx/sysc-greet/pull/166">#166</a><br>讓 Linux 登入畫面略過不可用或已設定隱藏的工作階段。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/Nomadcxx/sysc-greet"><img src="https://avatars.githubusercontent.com/u/143774106?v=4&amp;s=120" width="40" alt="Nomadcxx" title="sysc-greet"></a></td>
+<td><b><a href="https://github.com/Nomadcxx/sysc-greet">sysc-greet</a></b>　<a href="https://github.com/Nomadcxx/sysc-greet/pull/166">#166</a><br>讓 Linux 登入畫面略過不可用或已設定隱藏的工作階段。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/luskaner/ageServer"><img src="https://avatars.githubusercontent.com/u/1903842?v=4&amp;s=120" width="40" alt="luskaner" title="ageServer"></a></td>
-<td width="800"><b><a href="https://github.com/luskaner/ageServer">ageServer</a></b>　<a href="https://github.com/luskaner/ageServer/pull/784">#784</a><br>修正伺服器讀取遊戲客戶端所傳物品檢查碼的方式。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/luskaner/ageServer"><img src="https://avatars.githubusercontent.com/u/1903842?v=4&amp;s=120" width="40" alt="luskaner" title="ageServer"></a></td>
+<td><b><a href="https://github.com/luskaner/ageServer">ageServer</a></b>　<a href="https://github.com/luskaner/ageServer/pull/784">#784</a><br>修正伺服器讀取遊戲客戶端所傳物品檢查碼的方式。</td>
 </tr>
 <tr>
-<td align="center" width="68"><a href="https://github.com/magnussolution/magnusbilling"><img src="https://avatars.githubusercontent.com/u/17835020?v=4&amp;s=120" width="40" alt="magnussolution" title="MagnusBilling"></a></td>
-<td width="800"><b><a href="https://github.com/magnussolution/magnusbilling">MagnusBilling</a></b>　<a href="https://github.com/magnussolution/magnusbilling/pull/778">#778</a><br>修正 PHP 8 環境下回撥、簡訊與付款頁面的錯誤。</td>
+<td width="68" align="center" valign="middle"><a href="https://github.com/magnussolution/magnusbilling"><img src="https://avatars.githubusercontent.com/u/17835020?v=4&amp;s=120" width="40" alt="magnussolution" title="MagnusBilling"></a></td>
+<td><b><a href="https://github.com/magnussolution/magnusbilling">MagnusBilling</a></b>　<a href="https://github.com/magnussolution/magnusbilling/pull/778">#778</a><br>修正 PHP 8 環境下回撥、簡訊與付款頁面的錯誤。</td>
 </tr>
 </table>
 
 <sub>公開合併紀錄整理至 2026 年 12 月 27 日 · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">查看 GitHub 最新合併紀錄 →</a></sub>
 
 ## 我的作品
+
+我是 Eric，在台灣做產品資安與 CVE 協調。我寫工具協助調查 Windows 事件、追蹤 Linux 容器行為，也讓維運團隊能核對修補成效。
 
 <table>
 <tr>
