@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-<title id="t">Eric Zhuang 莊冠霖, Cybersecurity Engineer</title>
+<title id="t">Eric Chuang 莊冠霖, Cybersecurity Engineer</title>
 <desc id="d">An event log is read line by line. One record is damaged, and reading continues after it.</desc>
 <style>
 .n{font:700 76px "Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#F2F7F5;letter-spacing:-1.5px}
@@ -12,7 +12,7 @@
 @media (prefers-reduced-motion:reduce){.l{animation:none}}
 </style>
 <rect width="1200" height="320" rx="14" fill="#10211F"/>
-<text class="n" x="60" y="146">Eric Zhuang</text>
+<text class="n" x="60" y="146">Eric Chuang</text>
 <text class="z" x="63" y="202">莊冠霖</text>
 <text class="r" x="63" y="250">Cybersecurity Engineer</text>
 <g class="l" style="animation-delay:0.15s">

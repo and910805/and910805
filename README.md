@@ -1,4 +1,4 @@
-<img src="./assets/taipei-nights.gif" width="100%" alt="Eric Zhuang (莊冠霖) · Product Security Engineer · Taipei 101 at night">
+<img src="./assets/taipei-nights.gif?v=2" width="100%" alt="Eric Chuang (莊冠霖) · Product Security Engineer · Taipei 101 at night">
 
 <p align="center">
 <a href="https://kuanlin.online/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-086876?style=for-the-badge"></a> <a href="mailto:goole910805@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-253761?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a> <a href="https://ithelp.ithome.com.tw/users/20171891/ironman/8352"><img alt="iThome Ironman" src="https://img.shields.io/badge/iThome%20Ironman-503991?style=for-the-badge"></a> <a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png"><img alt="CEH Master" src="https://img.shields.io/badge/CEH%20Master-A82D62?style=for-the-badge"></a>
