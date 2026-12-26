@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<b>English</b>　·　<a href="./README.zh-TW.md">繁體中文</a>
+<b>English</b>　·　<a href="./README.zh-TW.md">繁體中文</a>　·　<a href="#projects-i-build">CVE &amp; projects ↓</a>
 </p>
 
 <p align="center">
@@ -143,15 +143,33 @@ Maintainers of <b>25 public projects</b> have merged <b><a href="https://github.
 
 I work on product security and CVE coordination in Taiwan. I build tools to help analysts trace an alert to its source and check whether a fix worked.
 
+### CVE Research and Remediation
+
+<table>
+<tr>
+<td colspan="2" valign="top" width="868"><b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE Research Lab</a></b>　<code>cve-repro-2026</code><br><br><b>70 public CVE case studies.</b> Did a patch change the result, or did a configuration change make the difference? I compare the evidence for each case and flag conclusions that depend on deployment settings.</td>
+</tr>
+<tr>
+<td valign="top" width="434"><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b><br><sub>Python · Streamlit</sub><br><br>Compare daily scans, prioritize fixes and verify the results in the next scan.<br><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">Compare fixes →</a></td>
+<td valign="top" width="434"><b><a href="https://github.com/and910805/vulnerability-patching">Vulnerability Patching Log</a></b><br><sub>Markdown · Remediation tracking</sub><br><br>Track each fix from assignment and due date to the evidence used to close it.<br><a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">Daily records →</a></td>
+</tr>
+</table>
+
+### Detection and Incident Response
+
 <table>
 <tr>
 <td valign="top" width="434"><b><a href="https://github.com/and910805/eventlens">EventLens</a></b><br><sub>Go · Windows</sub><br><br>Trace a Windows sign-in back to the host, timestamps and record IDs in the original log.<br><a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">Evidence view →</a></td>
 <td valign="top" width="434"><b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b><br><sub>Go · eBPF</sub><br><br>Follow a Linux container alert up the process tree to the service that started it.<br><a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">Sample event →</a></td>
 </tr>
 <tr>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b><br><sub>Python · Streamlit</sub><br><br>Compare daily scans, prioritize fixes and verify the results in the next scan.<br><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">Compare fixes →</a></td>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b><br><sub>AWS · CloudTrail</sub><br><br>Trace a simulated download outage from HTTP 500 errors to an overwritten S3 object.<br><a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">Case notes in Chinese →</a></td>
+<td valign="top" colspan="2" width="868"><b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b><br><sub>AWS · CloudTrail</sub><br><br>Trace a simulated download outage from HTTP 500 errors to an overwritten S3 object.<br><a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">Case notes in Chinese →</a></td>
 </tr>
+</table>
+
+### Desktop Tools
+
+<table>
 <tr>
 <td valign="top" width="434"><b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b><br><sub>Windows</sub><br><br>Check Codex and Claude Code quotas and reset times from the desktop.</td>
 <td valign="top" width="434"><b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b><br><sub>Screenshots</sub><br><br>Name a series once. Each screenshot gets the next number automatically.</td>

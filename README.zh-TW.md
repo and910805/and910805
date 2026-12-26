@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="./README.md">English</a>　·　<b>繁體中文</b>
+<a href="./README.md">English</a>　·　<b>繁體中文</b>　·　<a href="#我的作品">CVE 與作品 ↓</a>
 </p>
 
 <p align="center">
@@ -143,15 +143,33 @@
 
 我是 Eric，在台灣做產品資安與 CVE 協調。我寫工具協助調查 Windows 事件、追蹤 Linux 容器行為，也讓維運團隊能核對修補成效。
 
+### CVE 研究與修補
+
+<table>
+<tr>
+<td colspan="2" valign="top" width="868"><b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE 漏洞復現實驗室</a></b>　<code>cve-repro-2026</code><br><br><b>收錄 70 個公開 CVE 案例。</b> 同樣的問題不再出現，是修補生效，還是設定改變了？我把版本差異和設定差異分開記錄，標出哪些結論需要回到實際部署環境確認。</td>
+</tr>
+<tr>
+<td valign="top" width="434"><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b><br><sub>Python · Streamlit</sub><br><br>比對每日掃描結果、排出修補順序，再用下次掃描驗證成效。<br><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">比較修補方案 →</a></td>
+<td valign="top" width="434"><b><a href="https://github.com/and910805/vulnerability-patching">弱點修補紀錄</a></b><br><sub>Markdown · 修補追蹤</sub><br><br>從負責人與期限追蹤到驗收證據，分開記錄修補日與確認結案日。<br><a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">每日紀錄 →</a></td>
+</tr>
+</table>
+
+### 威脅偵測與事件應變
+
 <table>
 <tr>
 <td valign="top" width="434"><b><a href="https://github.com/and910805/eventlens">EventLens</a></b><br><sub>Go · Windows</sub><br><br>從 Windows 登入事件回查主機、時間戳記和原始紀錄編號。<br><a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">查看證據畫面 →</a></td>
 <td valign="top" width="434"><b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b><br><sub>Go · eBPF</sub><br><br>沿著程序樹，從 Linux 容器告警追查啟動程序的服務。<br><a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">事件範例 →</a></td>
 </tr>
 <tr>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b><br><sub>Python · Streamlit</sub><br><br>比對每日掃描結果、排出修補順序，再用下次掃描驗證成效。<br><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">比較修補方案 →</a></td>
-<td valign="top" width="434"><b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b><br><sub>AWS · CloudTrail</sub><br><br>在演練中從下載站的 HTTP 500 錯誤，一步步查到遭覆寫的 S3 物件。<br><a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">閱讀演練筆記 →</a></td>
+<td valign="top" colspan="2" width="868"><b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b><br><sub>AWS · CloudTrail</sub><br><br>在演練中從下載站的 HTTP 500 錯誤，一步步查到遭覆寫的 S3 物件。<br><a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">閱讀演練筆記 →</a></td>
 </tr>
+</table>
+
+### 桌面工具
+
+<table>
 <tr>
 <td valign="top" width="434"><b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b><br><sub>Windows</sub><br><br>在 Windows 桌面查看 Codex 和 Claude Code 的剩餘額度與重置時間。</td>
 <td valign="top" width="434"><b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b><br><sub>Screenshots</sub><br><br>替整組截圖取一次檔名，後續截圖就會自動編號儲存。</td>
