@@ -19,7 +19,7 @@ jobs:
   sync:
     if: github.repository == 'and910805/and910805' && github.ref == 'refs/heads/mainer'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: Update English and Traditional Chinese profiles
