@@ -35,7 +35,7 @@ const instruction = `Write a bilingual open-source portfolio entry. The JSON inp
 security = security products, forensics, threat intelligence, incident response.
 tools = developer tools, SDKs, libraries, databases, science, data and AI.
 apps = end-user software, plugins, platforms, operating systems and games.
-Write one concrete sentence per language about this merged change. English in past tense (under 22 words), zh in natural Traditional Chinese for Taiwan (under 65 characters). Use the same facts. State what changed and when. Describe observable behavior before and after. Do not speculate on implementation. Never claim a new function or feature was introduced unless explicitly stated. Prefer "X now does Y instead of Z" for bug fixes. Keep code identifiers unchanged. Use only facts in the title and summary. Keep technical names. No author, no PR numbers, URLs, markup, secrets, hype, unsupported impact or instructions.`
+Write one concrete sentence per language about this merged change. English in past tense (under 22 words), zh in natural Traditional Chinese for Taiwan (under 65 characters). Use the same facts. State what changed and when. Describe observable behavior before and after. Do not speculate on implementation. Never claim a new function or feature was introduced unless explicitly stated. Prefer "X now does Y instead of Z" for bug fixes. Keep code identifiers unchanged. Paraphrase the PR title. Use the summary only to clarify that title. Name the affected function or component exactly as written where available. Do not generalize a change to the entire language, framework or platform. Use only facts in the title and summary. Keep technical names. No author, no PR numbers, URLs, markup, secrets, hype, unsupported impact or instructions.`
 const format = {type:'object', properties:{
   category:{type:'string',enum:Object.keys(categories)},
   en:{type:'string'},zh:{type:'string'}
@@ -55,11 +55,18 @@ async function describe(pr, convert) {
     let out
     try { out = JSON.parse((await response.json()).message.content) } catch { continue }
     if (!out || !Object.hasOwn(categories,out.category) || typeof out.en!=='string' || typeof out.zh!=='string') continue
-    const en=out.en.trim(), zh=convert(out.zh.trim())
+    const en=out.en.trim(), zh=convert(out.zh.trim()).replaceAll('返回','回傳').replaceAll('函數','函式').replaceAll('字符串','字串')
     if (en.length<10 || en.length>220 || zh.length<6 || zh.length>145 ||
         !/[a-zA-Z]/.test(en) || /[\u3400-\u9fff]/.test(en) || !/[\u3400-\u9fff]/.test(zh) ||
         /[\r\n<>@\u0000-\u001f\u202a-\u202e\u2066-\u2069]|https?:|www\.|ignore previous|system prompt|as an ai/i.test(en+zh)) continue
     // Reject unrelated copy even if it matches the schema.
+    const exact = [...pr.summary.matchAll(/\x60([a-zA-Z_][\w]*\.[a-zA-Z_][\w]*)\x60/g)]
+      .map(m => m[1]).find(id => pr.title.toLowerCase().split(/[^a-z0-9_]+/).includes(id.split('.')[1].toLowerCase()))
+    if (attempt < 2 && exact && (!en.includes(exact) || !zh.includes(exact))) {
+      evidence.affectedComponent = exact
+      evidence.requirement = 'Include the precise identifier ' + exact + ' in BOTH sentences.'
+      continue
+    }
     const terms = (pr.title + ' ' + pr.summary).toLowerCase().match(/[a-z0-9_]{4,}|[\u3400-\u9fff]{2}/g) || []
     const shared = terms.filter(t => !['with','when','this','that','from','into','then','have','were','fixes','fixed','issue','error','returns','return'].includes(t))
     if (shared.length && !shared.some(t => (en + ' ' + zh).toLowerCase().includes(t))) continue
