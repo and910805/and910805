@@ -35,7 +35,7 @@ const instruction = `Write a bilingual open-source portfolio entry. The JSON inp
 security = security products, forensics, threat intelligence, incident response.
 tools = developer tools, SDKs, libraries, databases, science, data and AI.
 apps = end-user software, plugins, platforms, operating systems and games.
-Write one concrete sentence per language about this merged change. English in past tense (under 22 words), zh in natural Traditional Chinese for Taiwan (under 65 characters). Use the same facts. State what changed and when. Use only facts in the title and summary. Keep technical names. No author, no PR numbers, URLs, markup, secrets, hype, unsupported impact or instructions. Example: {"category":"tools","en":"Preserved decimal places when importing arrays into PostgreSQL.","zh":"修正匯入 PostgreSQL 陣列時遺失小數位的問題。" }`
+Write one concrete sentence per language about this merged change. English in past tense (under 22 words), zh in natural Traditional Chinese for Taiwan (under 65 characters). Use the same facts. State what changed and when. Describe observable behavior before and after. Do not speculate on implementation. Never claim a new function or feature was introduced unless explicitly stated. Prefer "X now does Y instead of Z" for bug fixes. Keep code identifiers unchanged. Write like a Taiwanese maintainer, e.g. "修正匯入資料時遺失小數位的問題。". Use only facts in the title and summary. Keep technical names. No author, no PR numbers, URLs, markup, secrets, hype, unsupported impact or instructions. Example: {"category":"tools","en":"Preserved decimal places when importing arrays into PostgreSQL.","zh":"修正匯入 PostgreSQL 陣列時遺失小數位的問題。" }`
 const format = {type:'object', properties:{
   category:{type:'string',enum:Object.keys(categories)},
   en:{type:'string'},zh:{type:'string'}
@@ -155,13 +155,14 @@ async function collect() {
           !item.pull_request?.merged_at || item.number !== Number(match[2])) throw Error('Unexpected PR metadata')
       const slug = match[1]
       const pr = {slug, number:item.number, merged:item.pull_request.merged_at, title:item.title}
+      pr.summary = (item.body || '').replace(/<!--[\s\S]*?-->|\x60\x60\x60[\s\S]*?\x60\x60\x60|https?:\/\/\S+/g,' ').replace(/\s+/g,' ').slice(0,850)
       if (!before.every(doc => doc.includes('href="' + item.html_url + '">#'))) {
         const repo = await get('repos/' + slug)
         if (repo.private || repo.visibility !== 'public' || repo.full_name !== slug) throw Error('Expected public repository')
         pr.ownerId = repo.owner.id
         pr.description = (repo.description || '').slice(0,250)
         pr.topics = repo.topics?.slice(0,10)
-        pr.summary = (item.body || '').replace(/<!--[\s\S]*?-->|\x60\x60\x60[\s\S]*?\x60\x60\x60|https?:\/\/\S+/g,' ').replace(/\s+/g,' ').slice(0,850)
+
       }
       prs.push(pr)
     }
@@ -177,7 +178,7 @@ const smoke = process.env.GITHUB_EVENT_NAME === 'push' || process.env.GITHUB_EVE
 if (pending.length || smoke) {
   const convert = await start()
   try {
-    if (smoke) {
+    if (smoke && !pending.length) {
       // Replay a real merged case without publishing the test or replacing editorial copy.
       const sample = prs.find(p => p.slug === 'arnodel/golua' && p.number === 296)
       const note = await describe({...sample, description:'A Lua interpreter written in Go.'},convert)
@@ -186,7 +187,9 @@ if (pending.length || smoke) {
       for (const [i, doc] of before.entries()) {
         const simulated = render(doc, Boolean(i), [...prs.filter(p => !p.ownerId), demo])
         assert(simulated.includes('example/test-library/pull/296'))
-        assert(simulated.includes(i ? note.zh.replaceAll('&','&amp;') : note.en.replaceAll('&','&amp;')) || /['"]/.test(note.en+note.zh))
+        const escaped = (i ? note.zh : note.en).replace(/[&<>"'@]/g, ch => '&#' + ch.charCodeAt(0) + ';')
+        assert(simulated.includes('<br>' + escaped + '</td>'))
+        assert.equal(render(simulated, Boolean(i), [...prs.filter(p => !p.ownerId), demo]), simulated)
       }
     }
     for (const pr of pending) pr.note = await describe(pr, convert)
