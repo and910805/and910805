@@ -7,14 +7,16 @@
 </p>
 
 <p align="center">
-<b><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">40 merged PRs</a></b> across <b>29 public projects</b>　<a href="#open-source-contributions">View contributions ↓</a>
+<b><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">45 merged PRs</a></b> across <b>34 public projects</b>　<a href="#open-source-contributions">View contributions ↓</a>
 </p>
 
+<!-- avatars:start -->
 <p align="center">
-<a href="https://github.com/Yamato-Security"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="46" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a> &nbsp; <a href="https://github.com/abrignoni"><img src="https://avatars.githubusercontent.com/u/28718987?v=4&amp;s=120" width="46" alt="abrignoni" title="iLEAPP · ALEAPP"></a> &nbsp; <a href="https://github.com/OpenCTI-Platform/connectors"><img src="https://avatars.githubusercontent.com/u/51881218?v=4&amp;s=120" width="46" alt="OpenCTI-Platform" title="OpenCTI Connectors"></a> &nbsp; <a href="https://github.com/open-policy-agent/regal"><img src="https://avatars.githubusercontent.com/u/16468693?v=4&amp;s=120" width="46" alt="open-policy-agent" title="Regal"></a> &nbsp; <a href="https://github.com/CERT-Polska/Artemis"><img src="https://avatars.githubusercontent.com/u/1210616?v=4&amp;s=120" width="46" alt="CERT-Polska" title="CERT Polska · Artemis"></a> &nbsp; <a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="https://avatars.githubusercontent.com/u/68380968?v=4&amp;s=120" width="46" alt="GamehunterKaan" title="AutoPWN Suite"></a> &nbsp; <a href="https://github.com/iJetLi/dsh-providers-hub"><img src="https://avatars.githubusercontent.com/u/33075485?v=4&amp;s=120" width="46" alt="iJetLi" title="dsh-providers-hub"></a> &nbsp; <a href="https://github.com/traceopt-ai/traceml"><img src="https://avatars.githubusercontent.com/u/226997947?v=4&amp;s=120" width="46" alt="traceopt-ai" title="traceml"></a> &nbsp; <a href="https://github.com/SAOS-3624/dsh-video-storyboard"><img src="https://avatars.githubusercontent.com/u/348517238?v=4&amp;s=120" width="46" alt="SAOS-3624" title="dsh-video-storyboard"></a> &nbsp; <a href="https://github.com/bruin-data/ingestr"><img src="https://avatars.githubusercontent.com/u/136024239?v=4&amp;s=120" width="46" alt="bruin-data" title="ingestr"></a> &nbsp; <a href="https://github.com/ixmilia/dxf-rs"><img src="https://avatars.githubusercontent.com/u/11447231?v=4&amp;s=120" width="46" alt="ixmilia" title="dxf-rs"></a> &nbsp; <a href="https://github.com/amqp-node/amqplib"><img src="https://avatars.githubusercontent.com/u/79077848?v=4&amp;s=120" width="46" alt="amqp-node" title="amqplib"></a> &nbsp; <a href="https://github.com/kahlan/kahlan"><img src="https://avatars.githubusercontent.com/u/22293566?v=4&amp;s=120" width="46" alt="kahlan" title="Kahlan"></a>
+<a href="https://github.com/Yamato-Security"><img src="https://avatars.githubusercontent.com/u/72480401?v=4&amp;s=120" width="40" alt="Yamato-Security" title="Hayabusa EVTX · Hayabusa · Suzaku · Sigma to Hayabusa"></a> &nbsp; <a href="https://github.com/abrignoni"><img src="https://avatars.githubusercontent.com/u/28718987?v=4&amp;s=120" width="40" alt="abrignoni" title="iLEAPP · ALEAPP"></a> &nbsp; <a href="https://github.com/OpenCTI-Platform/connectors"><img src="https://avatars.githubusercontent.com/u/51881218?v=4&amp;s=120" width="40" alt="OpenCTI-Platform" title="OpenCTI Connectors"></a> &nbsp; <a href="https://github.com/open-policy-agent/regal"><img src="https://avatars.githubusercontent.com/u/16468693?v=4&amp;s=120" width="40" alt="open-policy-agent" title="Regal"></a> &nbsp; <a href="https://github.com/CERT-Polska/Artemis"><img src="https://avatars.githubusercontent.com/u/1210616?v=4&amp;s=120" width="40" alt="CERT-Polska" title="CERT Polska · Artemis"></a> &nbsp; <a href="https://github.com/GamehunterKaan/AutoPWN-Suite"><img src="https://avatars.githubusercontent.com/u/68380968?v=4&amp;s=120" width="40" alt="GamehunterKaan" title="AutoPWN Suite"></a> &nbsp; <a href="https://github.com/iJetLi/dsh-providers-hub"><img src="https://avatars.githubusercontent.com/u/33075485?v=4&amp;s=120" width="40" alt="iJetLi" title="dsh-providers-hub"></a> &nbsp; <a href="https://github.com/traceopt-ai/traceml"><img src="https://avatars.githubusercontent.com/u/226997947?v=4&amp;s=120" width="40" alt="traceopt-ai" title="traceml"></a> &nbsp; <a href="https://github.com/SAOS-3624/dsh-video-storyboard"><img src="https://avatars.githubusercontent.com/u/348517238?v=4&amp;s=120" width="40" alt="SAOS-3624" title="dsh-video-storyboard"></a> &nbsp; <a href="https://github.com/bruin-data/ingestr"><img src="https://avatars.githubusercontent.com/u/136024239?v=4&amp;s=120" width="40" alt="bruin-data" title="ingestr"></a> &nbsp; <a href="https://github.com/ixmilia/dxf-rs"><img src="https://avatars.githubusercontent.com/u/11447231?v=4&amp;s=120" width="40" alt="ixmilia" title="dxf-rs"></a> &nbsp; <a href="https://github.com/amqp-node/amqplib"><img src="https://avatars.githubusercontent.com/u/79077848?v=4&amp;s=120" width="40" alt="amqp-node" title="amqplib"></a> &nbsp; <a href="https://github.com/kahlan/kahlan"><img src="https://avatars.githubusercontent.com/u/22293566?v=4&amp;s=120" width="40" alt="kahlan" title="Kahlan"></a> &nbsp; <a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://avatars.githubusercontent.com/u/130118553?v=4&amp;s=120" width="40" alt="chflame163" title="ComfyUI LayerStyle Advance"></a> &nbsp; <a href="https://github.com/merenlab/anvio"><img src="https://avatars.githubusercontent.com/u/22106511?v=4&amp;s=120" width="40" alt="merenlab" title="anvi’o"></a>
 <br>
-<a href="https://github.com/chflame163/ComfyUI_LayerStyle_Advance"><img src="https://avatars.githubusercontent.com/u/130118553?v=4&amp;s=120" width="46" alt="chflame163" title="ComfyUI LayerStyle Advance"></a> &nbsp; <a href="https://github.com/merenlab/anvio"><img src="https://avatars.githubusercontent.com/u/22106511?v=4&amp;s=120" width="46" alt="merenlab" title="anvi’o"></a> &nbsp; <a href="https://github.com/roundcube/roundcubemail"><img src="https://avatars.githubusercontent.com/u/1432918?v=4&amp;s=120" width="46" alt="roundcube" title="Roundcube"></a> &nbsp; <a href="https://github.com/rebeccapanel/Rebecca"><img src="https://avatars.githubusercontent.com/u/240171549?v=4&amp;s=120" width="46" alt="rebeccapanel" title="Rebecca"></a> &nbsp; <a href="https://github.com/ayuayue/PiDeck"><img src="https://avatars.githubusercontent.com/u/44837611?v=4&amp;s=120" width="46" alt="ayuayue" title="PiDeck"></a> &nbsp; <a href="https://github.com/snoww/loa-logs"><img src="https://avatars.githubusercontent.com/u/33789437?v=4&amp;s=120" width="46" alt="snoww" title="loa-logs"></a> &nbsp; <a href="https://github.com/Nomadcxx/sysc-greet"><img src="https://avatars.githubusercontent.com/u/143774106?v=4&amp;s=120" width="46" alt="Nomadcxx" title="sysc-greet"></a> &nbsp; <a href="https://github.com/luskaner/ageServer"><img src="https://avatars.githubusercontent.com/u/1903842?v=4&amp;s=120" width="46" alt="luskaner" title="ageServer"></a> &nbsp; <a href="https://github.com/magnussolution/magnusbilling"><img src="https://avatars.githubusercontent.com/u/17835020?v=4&amp;s=120" width="46" alt="magnussolution" title="MagnusBilling"></a> &nbsp; <a href="https://github.com/gopherium/gophenberg"><img src="https://avatars.githubusercontent.com/u/273763977?v=4&amp;s=120" width="46" alt="gopherium" title="Gophenberg"></a> &nbsp; <a href="https://github.com/jxxghp/MoviePilot-Plugins"><img src="https://avatars.githubusercontent.com/u/51039935?v=4&amp;s=120" width="46" alt="jxxghp" title="MoviePilot Plugins"></a> &nbsp; <a href="https://github.com/akarnokd/open-ig"><img src="https://avatars.githubusercontent.com/u/1269832?v=4&amp;s=120" width="46" alt="akarnokd" title="Open-IG"></a>
+<a href="https://github.com/roundcube/roundcubemail"><img src="https://avatars.githubusercontent.com/u/1432918?v=4&amp;s=120" width="40" alt="roundcube" title="Roundcube"></a> &nbsp; <a href="https://github.com/rebeccapanel/Rebecca"><img src="https://avatars.githubusercontent.com/u/240171549?v=4&amp;s=120" width="40" alt="rebeccapanel" title="Rebecca"></a> &nbsp; <a href="https://github.com/ayuayue/PiDeck"><img src="https://avatars.githubusercontent.com/u/44837611?v=4&amp;s=120" width="40" alt="ayuayue" title="PiDeck"></a> &nbsp; <a href="https://github.com/snoww/loa-logs"><img src="https://avatars.githubusercontent.com/u/33789437?v=4&amp;s=120" width="40" alt="snoww" title="loa-logs"></a> &nbsp; <a href="https://github.com/Nomadcxx/sysc-greet"><img src="https://avatars.githubusercontent.com/u/143774106?v=4&amp;s=120" width="40" alt="Nomadcxx" title="sysc-greet"></a> &nbsp; <a href="https://github.com/luskaner/ageServer"><img src="https://avatars.githubusercontent.com/u/1903842?v=4&amp;s=120" width="40" alt="luskaner" title="ageServer"></a> &nbsp; <a href="https://github.com/magnussolution/magnusbilling"><img src="https://avatars.githubusercontent.com/u/17835020?v=4&amp;s=120" width="40" alt="magnussolution" title="MagnusBilling"></a> &nbsp; <a href="https://github.com/gopherium/gophenberg"><img src="https://avatars.githubusercontent.com/u/273763977?v=4&amp;s=120" width="40" alt="gopherium" title="Gophenberg"></a> &nbsp; <a href="https://github.com/jxxghp/MoviePilot-Plugins"><img src="https://avatars.githubusercontent.com/u/51039935?v=4&amp;s=120" width="40" alt="jxxghp" title="MoviePilot Plugins"></a> &nbsp; <a href="https://github.com/akarnokd/open-ig"><img src="https://avatars.githubusercontent.com/u/1269832?v=4&amp;s=120" width="40" alt="akarnokd" title="Open-IG"></a> &nbsp; <a href="https://github.com/ciribob/DCS-SimpleRadioStandalone"><img src="https://avatars.githubusercontent.com/u/786992?v=4&amp;s=120" width="40" alt="ciribob" title="DCS-SimpleRadioStandalone"></a> &nbsp; <a href="https://github.com/Linsxyx/KugouMusic.NET"><img src="https://avatars.githubusercontent.com/u/213198410?v=4&amp;s=120" width="40" alt="Linsxyx" title="KugouMusic.NET"></a> &nbsp; <a href="https://github.com/RocketPy-Team/RocketPy"><img src="https://avatars.githubusercontent.com/u/111665661?v=4&amp;s=120" width="40" alt="RocketPy-Team" title="RocketPy"></a> &nbsp; <a href="https://github.com/arnodel/golua"><img src="https://avatars.githubusercontent.com/u/1611065?v=4&amp;s=120" width="40" alt="arnodel" title="golua"></a> &nbsp; <a href="https://github.com/lacs-project/sysknife"><img src="https://avatars.githubusercontent.com/u/294023908?v=4&amp;s=120" width="40" alt="lacs-project" title="sysknife"></a>
 </p>
+<!-- avatars:end -->
 
 ## Projects I build
 
@@ -79,6 +81,8 @@ Name a screenshot series once. SnipTag numbers each capture as you go.</td>
 
 A Windows event log I was working with seemed to end after 335 records. The parser had stopped at a damaged entry. After [my change to Hayabusa EVTX](https://github.com/Yamato-Security/hayabusa-evtx/pull/106), it reported the error and kept reading. The same file yielded **449 records, 114 more than before**.
 
+<!-- new-projects -->
+
 ### Digital forensics and security　<sup>20 PRs</sup>
 
 <table>
@@ -124,9 +128,21 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 </tr>
 </table>
 
-### Data, AI and developer tools　<sup>9 PRs</sup>
+### Data, AI and developer tools　<sup>12 PRs</sup>
 
 <table>
+<tr>
+<td width="68" align="center" valign="middle"><a href="https://github.com/lacs-project/sysknife"><img src="https://avatars.githubusercontent.com/u/294023908?v=4&amp;s=120" width="40" alt="lacs-project" title="sysknife"></a></td>
+<td><b><a href="https://github.com/lacs-project/sysknife">sysknife</a></b>　<a href="https://github.com/lacs-project/sysknife/pull/967">#967</a><br>Rejected misplaced command-line options so preview requests would not run the task.</td>
+</tr>
+<tr>
+<td width="68" align="center" valign="middle"><a href="https://github.com/arnodel/golua"><img src="https://avatars.githubusercontent.com/u/1611065?v=4&amp;s=120" width="40" alt="arnodel" title="golua"></a></td>
+<td><b><a href="https://github.com/arnodel/golua">golua</a></b>　<a href="https://github.com/arnodel/golua/pull/296">#296</a><br>Made string.rep return an error instead of panicking when the output is too large.</td>
+</tr>
+<tr>
+<td width="68" align="center" valign="middle"><a href="https://github.com/RocketPy-Team/RocketPy"><img src="https://avatars.githubusercontent.com/u/111665661?v=4&amp;s=120" width="40" alt="RocketPy-Team" title="RocketPy"></a></td>
+<td><b><a href="https://github.com/RocketPy-Team/RocketPy">RocketPy</a></b>　<a href="https://github.com/RocketPy-Team/RocketPy/pull/1355">#1355</a><br>Corrected apogee ellipse labels in KML exports.</td>
+</tr>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/iJetLi/dsh-providers-hub"><img src="https://avatars.githubusercontent.com/u/33075485?v=4&amp;s=120" width="40" alt="iJetLi" title="dsh-providers-hub"></a></td>
 <td><b><a href="https://github.com/iJetLi/dsh-providers-hub">dsh-providers-hub</a></b>　<a href="https://github.com/iJetLi/dsh-providers-hub/pull/328">#328</a><br>Corrected the output limit for DeepSeek V4 Flash and stopped retries on invalid parameters.</td>
@@ -165,9 +181,17 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 </tr>
 </table>
 
-### Applications and platforms　<sup>11 PRs</sup>
+### Applications and platforms　<sup>13 PRs</sup>
 
 <table>
+<tr>
+<td width="68" align="center" valign="middle"><a href="https://github.com/Linsxyx/KugouMusic.NET"><img src="https://avatars.githubusercontent.com/u/213198410?v=4&amp;s=120" width="40" alt="Linsxyx" title="KugouMusic.NET"></a></td>
+<td><b><a href="https://github.com/Linsxyx/KugouMusic.NET">KugouMusic.NET</a></b>　<a href="https://github.com/Linsxyx/KugouMusic.NET/pull/136">#136</a><br>Restored missing navigation keys for global shortcuts on Windows and Linux.</td>
+</tr>
+<tr>
+<td width="68" align="center" valign="middle"><a href="https://github.com/ciribob/DCS-SimpleRadioStandalone"><img src="https://avatars.githubusercontent.com/u/786992?v=4&amp;s=120" width="40" alt="ciribob" title="DCS-SimpleRadioStandalone"></a></td>
+<td><b><a href="https://github.com/ciribob/DCS-SimpleRadioStandalone">DCS-SimpleRadioStandalone</a></b>　<a href="https://github.com/ciribob/DCS-SimpleRadioStandalone/pull/1054">#1054</a><br>Fixed a Linux startup crash when the server listened on all interfaces.</td>
+</tr>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/gopherium/gophenberg"><img src="https://avatars.githubusercontent.com/u/273763977?v=4&amp;s=120" width="40" alt="gopherium" title="Gophenberg"></a></td>
 <td><b><a href="https://github.com/gopherium/gophenberg">Gophenberg</a></b>　<a href="https://github.com/gopherium/gophenberg/pull/835">#835</a><br>Made the CMS return 404 for group IDs outside the 32-bit integer range.</td>
@@ -210,7 +234,7 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 </tr>
 </table>
 
-<sub>Public merges through December 27, 2026 · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">Latest merges on GitHub →</a></sub>
+<sub>Latest merge December 27, 2026 · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">Latest merges on GitHub →</a></sub>
 
 ## Writing and background
 
