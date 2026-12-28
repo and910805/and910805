@@ -135,11 +135,11 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 <table>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/arkeep-io/arkeep"><img src="https://avatars.githubusercontent.com/u/262861193?v=4&amp;s=120" width="40" alt="arkeep-io" title="arkeep"></a></td>
-<td><b><a href="https://github.com/arkeep-io/arkeep">arkeep</a></b>　<a href="https://github.com/arkeep-io/arkeep/pull/592">#592</a><br>The scheduler now queues backups that take longer than 10 seconds to claim destinations instead of keeping them in the `pending` state.</td>
+<td><b><a href="https://github.com/arkeep-io/arkeep">arkeep</a></b>　<a href="https://github.com/arkeep-io/arkeep/pull/592">#592</a><br>Requeued backup jobs when reserving a destination timed out after 10 seconds, so later backups could run.</td>
 </tr>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/rogerfar/rdt-client"><img src="https://avatars.githubusercontent.com/u/1142915?v=4&amp;s=120" width="40" alt="rogerfar" title="rdt-client"></a></td>
-<td><b><a href="https://github.com/rogerfar/rdt-client">rdt-client</a></b>　<a href="https://github.com/rogerfar/rdt-client/pull/1094">#1094</a><br>The client now returns a 400 error for invalid magnet links instead of throwing an exception.</td>
+<td><b><a href="https://github.com/rogerfar/rdt-client">rdt-client</a></b>　<a href="https://github.com/rogerfar/rdt-client/pull/1094">#1094</a><br>Fixed three API endpoints that returned HTTP 500 for invalid magnet links. They now return HTTP 400.</td>
 </tr>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/lacs-project/sysknife"><img src="https://avatars.githubusercontent.com/u/294023908?v=4&amp;s=120" width="40" alt="lacs-project" title="sysknife"></a></td>
@@ -196,7 +196,7 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 <table>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/RotorHazard/RotorHazard"><img src="https://avatars.githubusercontent.com/u/46894936?v=4&amp;s=120" width="40" alt="RotorHazard" title="RotorHazard"></a></td>
-<td><b><a href="https://github.com/RotorHazard/RotorHazard">RotorHazard</a></b>　<a href="https://github.com/RotorHazard/RotorHazard/pull/1223">#1223</a><br>Node stream now excludes deleted laps instead of showing them as normal laps.</td>
+<td><b><a href="https://github.com/RotorHazard/RotorHazard">RotorHazard</a></b>　<a href="https://github.com/RotorHazard/RotorHazard/pull/1223">#1223</a><br>Removed deleted laps from the node stream’s list of recent laps.</td>
 </tr>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/Linsxyx/KugouMusic.NET"><img src="https://avatars.githubusercontent.com/u/213198410?v=4&amp;s=120" width="40" alt="Linsxyx" title="KugouMusic.NET"></a></td>
