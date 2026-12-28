@@ -135,11 +135,11 @@
 <table>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/arkeep-io/arkeep"><img src="https://avatars.githubusercontent.com/u/262861193?v=4&amp;s=120" width="40" alt="arkeep-io" title="arkeep"></a></td>
-<td><b><a href="https://github.com/arkeep-io/arkeep">arkeep</a></b>　<a href="https://github.com/arkeep-io/arkeep/pull/592">#592</a><br>排程器現在會將需要更長時間來宣告目的地的備份排隊，而不是將其保留在`pending`狀態。</td>
+<td><b><a href="https://github.com/arkeep-io/arkeep">arkeep</a></b>　<a href="https://github.com/arkeep-io/arkeep/pull/592">#592</a><br>備份排程器在 10 秒內無法取得儲存目的地時，會將工作重新排隊，避免卡在待處理狀態。</td>
 </tr>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/rogerfar/rdt-client"><img src="https://avatars.githubusercontent.com/u/1142915?v=4&amp;s=120" width="40" alt="rogerfar" title="rdt-client"></a></td>
-<td><b><a href="https://github.com/rogerfar/rdt-client">rdt-client</a></b>　<a href="https://github.com/rogerfar/rdt-client/pull/1094">#1094</a><br>客戶端現在回傳400錯誤而不是丟擲異常處理無效的磁力連結。</td>
+<td><b><a href="https://github.com/rogerfar/rdt-client">rdt-client</a></b>　<a href="https://github.com/rogerfar/rdt-client/pull/1094">#1094</a><br>修正無效磁力連結引發的伺服器錯誤，讓 API 回傳 HTTP 400。</td>
 </tr>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/lacs-project/sysknife"><img src="https://avatars.githubusercontent.com/u/294023908?v=4&amp;s=120" width="40" alt="lacs-project" title="sysknife"></a></td>
@@ -196,7 +196,7 @@
 <table>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/RotorHazard/RotorHazard"><img src="https://avatars.githubusercontent.com/u/46894936?v=4&amp;s=120" width="40" alt="RotorHazard" title="RotorHazard"></a></td>
-<td><b><a href="https://github.com/RotorHazard/RotorHazard">RotorHazard</a></b>　<a href="https://github.com/RotorHazard/RotorHazard/pull/1223">#1223</a><br>節流不再顯示已刪除的圈，而是將其排除在外。</td>
+<td><b><a href="https://github.com/RotorHazard/RotorHazard">RotorHazard</a></b>　<a href="https://github.com/RotorHazard/RotorHazard/pull/1223">#1223</a><br>修正節點串流頁面仍顯示已刪除圈速紀錄的問題。</td>
 </tr>
 <tr>
 <td width="68" align="center" valign="middle"><a href="https://github.com/Linsxyx/KugouMusic.NET"><img src="https://avatars.githubusercontent.com/u/213198410?v=4&amp;s=120" width="40" alt="Linsxyx" title="KugouMusic.NET"></a></td>
