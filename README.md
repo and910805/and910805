@@ -1,4 +1,4 @@
-<img src="./assets/taipei-nights.gif?v=2" width="100%" alt="Eric Chuang (莊冠霖) · Product Security Engineer · Taipei 101 at night">
+<img src="./assets/taipei-nights.gif?v=2" width="100%" alt="Eric Chuang · Product Security Engineer · Taipei 101 at night">
 
 <h3 align="center">CEH Master &nbsp;<a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png">#2 worldwide</a> · Mar&nbsp;2026</h3>
 
