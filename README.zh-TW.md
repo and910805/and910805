@@ -257,11 +257,9 @@
 [2025 iThome 鐵人賽系列文章](https://ithelp.ithome.com.tw/users/20171891/ironman/8352) · [雲端事件應變演練](https://github.com/and910805/incident-response-lab-notes)
 
 <details>
-<summary><b>CEH Master 證書與官方月榜</b></summary>
+<summary><b>CEH Master 官方月榜</b></summary>
 
 EC-Council 的 [2026 年 3 月 CEH Master 全球排行榜](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png) 上，我的署名是 **Kuan Lin Chuang**。
-
-<img src="./ECC-CEHMaster-Certificate.png" width="680" alt="EC-Council CEH Master 證書">
 
 </details>
 

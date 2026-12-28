@@ -257,11 +257,9 @@ I’ve worked in enterprise security operations, endpoint detection and ISO 2700
 [2025 iThome Ironman series](https://ithelp.ithome.com.tw/users/20171891/ironman/8352) · [Cloud incident response exercises](https://github.com/and910805/incident-response-lab-notes)
 
 <details>
-<summary><b>CEH Master certificate and leaderboard</b></summary>
+<summary><b>CEH Master leaderboard</b></summary>
 
 EC-Council lists me as **Kuan Lin Chuang** on the [March 2026 CEH Master leaderboard](https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png).
-
-<img src="./ECC-CEHMaster-Certificate.png" width="680" alt="EC-Council CEH Master certificate">
 
 </details>
 
