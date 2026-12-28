@@ -1,4 +1,4 @@
-<img src="./assets/taipei-nights.gif?v=2" width="100%" alt="莊冠霖 Eric Chuang｜產品資安工程師｜台北 101 像素夜景">
+<img src="./assets/taipei-nights.gif?v=2" width="100%" alt="Eric Chuang｜產品資安工程師｜台北 101 像素夜景">
 
 <h3 align="center">CEH Master &nbsp;<a href="https://cdn.eccouncil.org/wp-content/uploads/2026/07/02102621/ethical-hacking-leaderboard-march-2026-scaled.png">全球第 2 名</a> · 2026&nbsp;年&nbsp;3&nbsp;月</h3>
 
