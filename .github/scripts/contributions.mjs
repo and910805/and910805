@@ -110,7 +110,7 @@ function render(doc, zh, prs) {
         owners.add(owner.toLowerCase())
         icons.push(icon(40))
       }
-      const head = '### ' + categories[note.category][Number(zh)] + '　<sup>'
+      const head = '<summary><b>' + categories[note.category][Number(zh)] + '</b>　<sup>'
       const section = doc.indexOf(head)
       const start = doc.indexOf('<table>', section) + 7
       if (section < 0 || start < 7) throw Error('Missing category ' + head)
@@ -131,7 +131,7 @@ function render(doc, zh, prs) {
   const result = doc.replace(wall[1], grid.join('\n<br>\n'))
     .replace(/\d+(?= (?:merged PRs|筆已合併 PR))/, String(actual.length))
     .replace(/\d+(?= (?:public projects|個外部公開專案))/, String(repos))
-    .replace(/(### [^\n]+　<sup>)[^<]+(<\/sup>\n\n<table>[\s\S]*?<\/table>)/g, (_, a, b) => {
+    .replace(/(<summary><b>[^<]+<\/b>　<sup>)[^<]+(<\/sup><\/summary>\n\n<table>[\s\S]*?<\/table>)/g, (_, a, b) => {
       const n = links(b).length
       return a + n + (zh ? ' 筆 PR' : n === 1 ? ' PR' : ' PRs') + b
     })

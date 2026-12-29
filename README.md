@@ -26,58 +26,57 @@ I work on product security and CVE coordination in Taiwan. My notes cover the ve
 
 ### CVE research and remediation
 
-<table>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/cve-repro-2026"><img src="./assets/projects/cve.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE Research Lab</a></b>　<sub>70 cases · Docker</sub><br>
-I compared affected and patched versions and documented when the result depended on configuration.</td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img src="./assets/projects/nessus.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b>　<sub>Python · Streamlit</sub><br>
-Compare two scans to see which findings disappeared, which returned and which need a second look. <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">Dashboard →</a></td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/vulnerability-patching"><img src="./assets/projects/patches.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/vulnerability-patching">Patching Log</a></b>　<sub>Markdown</sub><br>
-Each entry records who owns a fix, when it was applied and what evidence closed the ticket. <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">Log entries →</a></td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/and910805/cve-repro-2026"><img align="left" src="./assets/projects/cve.svg?v=2" width="44" height="44" alt="2026 CVE Research Lab"></a>
+  <b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE Research Lab</a></b>　<samp>Docker</samp><br>
+  I compared versions and settings across 70 CVE cases.
+</p>
+
+<p>
+  <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img align="left" src="./assets/projects/nessus.svg?v=2" width="44" height="44" alt="Nessus Dashboard"></a>
+  <b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus Dashboard</a></b>　<samp>Python&nbsp;·&nbsp;Streamlit</samp><br>
+  See which findings cleared or returned between scans. <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">Dashboard&nbsp;→</a>
+</p>
+
+<p>
+  <a href="https://github.com/and910805/vulnerability-patching"><img align="left" src="./assets/projects/patches.svg?v=2" width="44" height="44" alt="Patching Log"></a>
+  <b><a href="https://github.com/and910805/vulnerability-patching">Patching Log</a></b>　<samp>Markdown</samp><br>
+  See who owned each fix, when it shipped and how it was verified. <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">Log&nbsp;entries&nbsp;→</a>
+</p>
 
 ### Detection and incident response
 
-<table>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/eventlens"><img src="./assets/projects/eventlens.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/eventlens">EventLens</a></b>　<sub>Go · Windows</sub><br>
-Trace a Windows sign-in back to the original host, timestamps and event records. <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">Evidence view →</a></td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/mini-edr"><img src="./assets/projects/edr.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b>　<sub>Go · eBPF</sub><br>
-Follow the process tree from a Linux container alert to the service that started it. <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">Sample event →</a></td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/incident-response-lab-notes"><img src="./assets/projects/incident.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b>　<sub>AWS · CloudTrail</sub><br>
-A download site starts returning HTTP 500. In this exercise I used CloudTrail and deployment logs to trace the outage to an overwritten S3 object. <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">Case notes in Chinese →</a></td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/and910805/eventlens"><img align="left" src="./assets/projects/eventlens.svg?v=2" width="44" height="44" alt="EventLens"></a>
+  <b><a href="https://github.com/and910805/eventlens">EventLens</a></b>　<samp>Go&nbsp;·&nbsp;Windows</samp><br>
+  Trace a Windows sign-in to its source host and time. <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">Evidence&nbsp;view&nbsp;→</a>
+</p>
+
+<p>
+  <a href="https://github.com/and910805/mini-edr"><img align="left" src="./assets/projects/edr.svg?v=2" width="44" height="44" alt="mini-edr"></a>
+  <b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b>　<samp>Go&nbsp;·&nbsp;eBPF</samp><br>
+  Follow a Linux container alert up the process tree. <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">Sample&nbsp;event&nbsp;→</a>
+</p>
+
+<p>
+  <a href="https://github.com/and910805/incident-response-lab-notes"><img align="left" src="./assets/projects/incident.svg?v=2" width="44" height="44" alt="Incident Response Lab Notes"></a>
+  <b><a href="https://github.com/and910805/incident-response-lab-notes">Incident Response Lab Notes</a></b>　<samp>AWS</samp><br>
+  I used CloudTrail to trace HTTP 500 errors to an S3 overwrite. <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">Notes&nbsp;(中文)&nbsp;→</a>
+</p>
 
 ### Desktop tools
 
-<table>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/QuotaDock"><img src="./assets/projects/quota.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b>　<sub>Windows</sub><br>
-See how much Codex and Claude Code quota is left and when it resets.</td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/SnipTag"><img src="./assets/projects/snip.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b>　<sub>Windows</sub><br>
-Name a screenshot series once. SnipTag numbers each capture as you go.</td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/and910805/QuotaDock"><img align="left" src="./assets/projects/quota.svg?v=2" width="44" height="44" alt="QuotaDock"></a>
+  <b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b>　<samp>Windows</samp><br>
+  Check the remaining quota and reset times for Codex and Claude Code.
+</p>
+
+<p>
+  <a href="https://github.com/and910805/SnipTag"><img align="left" src="./assets/projects/snip.svg?v=2" width="44" height="44" alt="SnipTag"></a>
+  <b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b>　<samp>Windows</samp><br>
+  Name a screenshot series once. SnipTag numbers each capture as you go.
+</p>
 
 ## Open source contributions
 
@@ -85,7 +84,8 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 
 <!-- new-projects -->
 
-### Digital forensics and security　<sup>20 PRs</sup>
+<details>
+<summary><b>Digital forensics and security</b>　<sup>20 PRs</sup></summary>
 
 <table>
 <tr>
@@ -130,7 +130,10 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 </tr>
 </table>
 
-### Data, AI and developer tools　<sup>19 PRs</sup>
+</details>
+
+<details>
+<summary><b>Data, AI and developer tools</b>　<sup>19 PRs</sup></summary>
 
 <table>
 <tr>
@@ -211,7 +214,10 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 </tr>
 </table>
 
-### Applications and platforms　<sup>15 PRs</sup>
+</details>
+
+<details>
+<summary><b>Applications and platforms</b>　<sup>15 PRs</sup></summary>
 
 <table>
 <tr>
@@ -271,6 +277,8 @@ A Windows event log I was working with seemed to end after 335 records. The pars
 <td><b><a href="https://github.com/magnussolution/magnusbilling">MagnusBilling</a></b>　<a href="https://github.com/magnussolution/magnusbilling/pull/778">#778</a><br>Restored callback, text messaging and payment pages on PHP 8.</td>
 </tr>
 </table>
+
+</details>
 
 <sub>Latest merge December 29, 2026 · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">Latest merges on GitHub →</a></sub>
 

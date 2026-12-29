@@ -26,58 +26,57 @@
 
 ### CVE 研究與修補
 
-<table>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/cve-repro-2026"><img src="./assets/projects/cve.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE 研究紀錄</a></b>　<sub>70 個案例 · Docker</sub><br>
-逐案比對修補前後的版本，另行註明哪些結果取決於部署設定。</td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img src="./assets/projects/nessus.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus 儀表板</a></b>　<sub>Python · Streamlit</sub><br>
-比對兩次掃描，看出哪些項目已排除、哪些又出現了。 <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">查看畫面 →</a></td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/vulnerability-patching"><img src="./assets/projects/patches.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/vulnerability-patching">弱點修補紀錄</a></b>　<sub>Markdown</sub><br>
-每筆紀錄都保留負責人、修補時間，以及確認可以結案的證據。 <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">每日紀錄 →</a></td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/and910805/cve-repro-2026"><img align="left" src="./assets/projects/cve.svg?v=2" width="44" height="44" alt="2026 CVE 研究紀錄"></a>
+  <b><a href="https://github.com/and910805/cve-repro-2026">2026 CVE 研究紀錄</a></b>　<samp>70&nbsp;個案例&nbsp;·&nbsp;Docker</samp><br>
+  逐案比對修補前後的版本，記下哪些部署設定會影響結果。
+</p>
+
+<p>
+  <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard"><img align="left" src="./assets/projects/nessus.svg?v=2" width="44" height="44" alt="Nessus 儀表板"></a>
+  <b><a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard">Nessus 儀表板</a></b>　<samp>Python&nbsp;·&nbsp;Streamlit</samp><br>
+  比對兩次掃描，找出已排除、再次出現和仍需確認的弱點。 <a href="https://github.com/and910805/Nessus-Vulnerability-Dashboard/blob/mainer/docs/screenshots/what-if-desktop.png">查看畫面&nbsp;→</a>
+</p>
+
+<p>
+  <a href="https://github.com/and910805/vulnerability-patching"><img align="left" src="./assets/projects/patches.svg?v=2" width="44" height="44" alt="弱點修補紀錄"></a>
+  <b><a href="https://github.com/and910805/vulnerability-patching">弱點修補紀錄</a></b>　<samp>Markdown</samp><br>
+  每筆紀錄都列出負責人、修補時間和結案依據。 <a href="https://github.com/and910805/vulnerability-patching/tree/main/patches">每日紀錄&nbsp;→</a>
+</p>
 
 ### 威脅偵測與事件應變
 
-<table>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/eventlens"><img src="./assets/projects/eventlens.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/eventlens">EventLens</a></b>　<sub>Go · Windows</sub><br>
-從一次 Windows 登入追查到原始主機、時間和事件紀錄。 <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">證據畫面 →</a></td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/mini-edr"><img src="./assets/projects/edr.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b>　<sub>Go · eBPF</sub><br>
-收到 Linux 容器告警後，沿著程序樹找到最初啟動它的服務。 <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">事件範例 →</a></td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/incident-response-lab-notes"><img src="./assets/projects/incident.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/incident-response-lab-notes">事件應變演練筆記</a></b>　<sub>AWS · CloudTrail</sub><br>
-下載站突然出現一連串 HTTP 500。在這場演練中，我用 CloudTrail 和部署紀錄追查到遭覆寫的 S3 物件。 <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">閱讀筆記 →</a></td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/and910805/eventlens"><img align="left" src="./assets/projects/eventlens.svg?v=2" width="44" height="44" alt="EventLens"></a>
+  <b><a href="https://github.com/and910805/eventlens">EventLens</a></b>　<samp>Go&nbsp;·&nbsp;Windows</samp><br>
+  從一次 Windows 登入追查到來源主機、時間和事件紀錄。 <a href="https://github.com/and910805/eventlens/blob/main/docs/screenshots/eventlens-windows-demo.png">證據畫面&nbsp;→</a>
+</p>
+
+<p>
+  <a href="https://github.com/and910805/mini-edr"><img align="left" src="./assets/projects/edr.svg?v=2" width="44" height="44" alt="mini-edr"></a>
+  <b><a href="https://github.com/and910805/mini-edr">mini-edr</a></b>　<samp>Go&nbsp;·&nbsp;eBPF</samp><br>
+  收到 Linux 容器告警後，沿著程序樹找到最初啟動它的服務。 <a href="https://github.com/and910805/mini-edr/blob/main/docs/events.md">事件範例&nbsp;→</a>
+</p>
+
+<p>
+  <a href="https://github.com/and910805/incident-response-lab-notes"><img align="left" src="./assets/projects/incident.svg?v=2" width="44" height="44" alt="事件應變演練筆記"></a>
+  <b><a href="https://github.com/and910805/incident-response-lab-notes">事件應變演練筆記</a></b>　<samp>AWS&nbsp;·&nbsp;CloudTrail</samp><br>
+  我從下載站的 HTTP 500 錯誤追查到遭覆寫的 S3 物件。 <a href="https://github.com/and910805/incident-response-lab-notes/blob/mainer/labs/02-s3-download-outage.md">閱讀筆記&nbsp;→</a>
+</p>
 
 ### 桌面工具
 
-<table>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/QuotaDock"><img src="./assets/projects/quota.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b>　<sub>Windows</sub><br>
-在桌面查看 Codex 和 Claude Code 還剩多少額度、何時重置。</td>
-</tr>
-<tr>
-<td width="72" align="center" valign="middle"><a href="https://github.com/and910805/SnipTag"><img src="./assets/projects/snip.svg" width="42" alt=""></a></td>
-<td><b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b>　<sub>Windows</sub><br>
-替整組截圖取一次檔名，後續截圖就會自動編號儲存。</td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/and910805/QuotaDock"><img align="left" src="./assets/projects/quota.svg?v=2" width="44" height="44" alt="QuotaDock"></a>
+  <b><a href="https://github.com/and910805/QuotaDock">QuotaDock</a></b>　<samp>Windows</samp><br>
+  在桌面查看 Codex 和 Claude Code 的剩餘額度與重置時間。
+</p>
+
+<p>
+  <a href="https://github.com/and910805/SnipTag"><img align="left" src="./assets/projects/snip.svg?v=2" width="44" height="44" alt="SnipTag"></a>
+  <b><a href="https://github.com/and910805/SnipTag">SnipTag</a></b>　<samp>Windows</samp><br>
+  替一組截圖取一次檔名，後續截圖就會自動編號儲存。
+</p>
 
 ## 開源貢獻
 
@@ -85,7 +84,8 @@
 
 <!-- new-projects -->
 
-### 數位鑑識與資安　<sup>20 筆 PR</sup>
+<details>
+<summary><b>數位鑑識與資安</b>　<sup>20 筆 PR</sup></summary>
 
 <table>
 <tr>
@@ -130,7 +130,10 @@
 </tr>
 </table>
 
-### 資料、AI 與開發工具　<sup>19 筆 PR</sup>
+</details>
+
+<details>
+<summary><b>資料、AI 與開發工具</b>　<sup>19 筆 PR</sup></summary>
 
 <table>
 <tr>
@@ -211,7 +214,10 @@
 </tr>
 </table>
 
-### 應用程式與平台　<sup>15 筆 PR</sup>
+</details>
+
+<details>
+<summary><b>應用程式與平台</b>　<sup>15 筆 PR</sup></summary>
 
 <table>
 <tr>
@@ -271,6 +277,8 @@
 <td><b><a href="https://github.com/magnussolution/magnusbilling">MagnusBilling</a></b>　<a href="https://github.com/magnussolution/magnusbilling/pull/778">#778</a><br>修正 PHP 8 環境下回撥、簡訊與付款頁面的錯誤。</td>
 </tr>
 </table>
+
+</details>
 
 <sub>最近合併 2026年12月29日 · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aand910805+-user%3Aand910805&amp;type=pullrequests">查看 GitHub 最新合併紀錄 →</a></sub>
 
